@@ -43,7 +43,7 @@ const QUOTES=[['Bram is sterk in het vertalen van onze requirements naar mobile 
 
 const ARTS=window.ARTICLES.nl;
 
-const closer=(cs)=>`<section class="closer"><p class="label rv">Interesse? Neem gerust contact op</p><a class="big" href="#contact" data-c="link">Kennismaken <em>→</em></a></section>
+const closer=(cs)=>`<section class="closer"><p class="label rv">Interesse? Neem gerust contact op</p><a class="big" href="#contact" data-c="link">Contact <em>→</em></a></section>
 <footer class="ftr"><p class="fnote">© De Merkenstudio · Hoogland (Amersfoort) · KVK 88593541 · <a href="#voorwaarden">Algemene voorwaarden</a></p><div class="soc"><a${ext(LI)}>${ICO.li}LinkedIn</a><a${ext(DR)}>${ICO.dr}Dribbble</a></div></footer>`;
 
 const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data-c="view">${media(c.img,'r45',true,c.client+' — '+c.title)}<div class="meta"><b>${c.client} — ${c.title}</b><span class="mute">${c.year}</span></div><p>${c.short}</p><div class="tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div></a>`;
@@ -228,7 +228,7 @@ about:()=>`
  <h2 class="h3" style="margin-top:36px">Werkervaring</h2>
  <p>Ik heb ruim tien jaar ervaring als UX- en product designer voor organisaties van klein tot groot, in sectoren als de zorg, de bankenwereld, verzekeringen en de energiesector. Figma, Sketch en Adobe kennen voor mij weinig geheimen meer.</p>
  <p>Wil je een keer sparren over een idee voor een nieuwe website, huisstijl of digitaal product? Neem dan gerust vrijblijvend contact met me op.</p>
- <a class="go" href="#contact" data-c="link"><i>↘</i>Kennismaken</a></div>
+ <a class="go" href="#contact" data-c="link"><i>↘</i>Neem contact op</a></div>
  <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv"><div class="par"><img src="/media/2611-bram-peulers-brug.webp" alt="Bram Peulers op een houten brug in het bos" loading="lazy"></div></div></section>
 <section class="sec" style="padding-top:0"><div class="skills">
@@ -293,7 +293,7 @@ const STR={
  nl:{nav_portfolio:'Projecten',nav_art:'Blog',nav_about:'Over mij',sub:'Freelance product designer (UX & UI)',mtag:'Product design · Huisstijl · Websites',close:'Sluiten ✕',
   view:'Bekijk',zoom:'Vergroot',lbCase:'Dit project is uitgewerkt als volledige case, met uitdaging, aanpak en resultaat.',lbArch:n=>'Een ontwerp voor '+n+' uit mijn archief.',lbRead:'Lees de case',
   fErr:'Vul je naam, een geldig e-mailadres en je vraag in.',fBusy:'Bezig met versturen…',fOk:n=>'Bedankt, '+n+'! Je bericht is verstuurd. Ik neem zo snel mogelijk contact met je op.',fFail:'Versturen lukte niet. Mail je bericht direct naar <a class="ulink" href="mailto:'+MAIL+'">'+MAIL+'</a>.',fSubj:'Nieuw bericht via demerkenstudio.nl',
-  menu:'Menu openen',titles:{home:'Freelance product designer (UX & UI)',ai:'AI-prototyping',voorwaarden:'Algemene voorwaarden',portfolio:'Projecten',product:'Product design (UX & UI)',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Kennismaken'}}
+  menu:'Menu openen',titles:{home:'Freelance product designer (UX & UI)',ai:'AI-prototyping',voorwaarden:'Algemene voorwaarden',portfolio:'Projecten',product:'Product design (UX & UI)',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Contact'}}
 };
 STR.en=STR.nl;
 let S=STR.nl;
@@ -313,9 +313,9 @@ const META={nl:{
   voorwaarden:'De algemene voorwaarden van De Merkenstudio (Bram Peulers, KVK 88593541) voor opdrachten in product design, huisstijl, websites en AI-prototyping.',
   artikelen:'Blogs over product design, UX, huisstijlen, websites, design systems en prototypen met AI. Door Bram Peulers van De Merkenstudio.',
   about:'Bram Peulers is het gezicht achter De Merkenstudio: freelance product designer (UX & UI) uit Amersfoort met ruim tien jaar ervaring.',
-  contact:'Kennismaken met De Merkenstudio? Neem contact op met Bram Peulers uit Hoogland (Amersfoort) over product design, een huisstijl of een nieuwe website.'}};
+  contact:'Neem contact op met De Merkenstudio (Bram Peulers, Hoogland bij Amersfoort) over product design, een huisstijl, een nieuwe website of AI-prototyping.'}};
 META.en=META.nl;
-const FULL={nl:{home:'De Merkenstudio — Freelance product designer (UX & UI)',portfolio:'Projecten — De Merkenstudio',product:'Product design (UX & UI) — De Merkenstudio',huisstijl:'Huisstijl laten ontwerpen — De Merkenstudio',websites:'Website laten maken — De Merkenstudio',ai:'AI-prototyping — van idee naar werkend prototype | De Merkenstudio',voorwaarden:'Algemene voorwaarden — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Kennismaken — De Merkenstudio'}};
+const FULL={nl:{home:'De Merkenstudio — Freelance product designer (UX & UI)',portfolio:'Projecten — De Merkenstudio',product:'Product design (UX & UI) — De Merkenstudio',huisstijl:'Huisstijl laten ontwerpen — De Merkenstudio',websites:'Website laten maken — De Merkenstudio',ai:'AI-prototyping — van idee naar werkend prototype | De Merkenstudio',voorwaarden:'Algemene voorwaarden — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Contact — De Merkenstudio'}};
 FULL.en=FULL.nl;
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };
 const setTag=(sel,make)=>{ let el=document.head.querySelector(sel); if(!el){ el=make(); document.head.appendChild(el); } return el; };
