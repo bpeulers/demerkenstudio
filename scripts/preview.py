@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Maakt een preview-versie (relatieve paden + hash-routing) in ../preview voor de Claude-artifactviewer.
+Niet nodig voor de echte site op Vercel."""
+import os, re, shutil
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(os.path.dirname(ROOT), 'preview')
+if os.path.isdir(OUT): shutil.rmtree(OUT)
+os.makedirs(OUT)
+for d in ('css', 'js', 'media'): shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d))
+for f in ('favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'og-image.jpg'): shutil.copy(os.path.join(ROOT, f), OUT)
+rel = lambda s: re.sub(r'(href|src)="/(css|js|media|favicon[^"]*|apple-touch-icon\.png)', r'\1="\2', s)
+h = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+h = rel(h)
+h = re.sub(r'\?v=\d+', '', h)
+h = h.replace('<body>', '<body>', 1)
+open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(h)
+m = open(os.path.join(OUT, 'js/main.js'), encoding='utf-8').read()
+m = m.replace('src="/media/', 'src="media/').replace('href="/media/', 'href="media/').replace("='/media/'", "='media/'")
+m = m.replace("const pathOf=(l,h)=>{", "const pathOf=(l,h)=>{ return '#'+h; ", 1)
+m = re.sub(r"const route=\(\)=>\{.*?\n\};\n", "const route=()=>{ const h=decodeURIComponent(location.hash.slice(1))||'home'; return {l:'nl',h}; };\naddEventListener('hashchange',()=>go());\n", m, count=1, flags=re.S)
+m = m.replace("addEventListener('popstate',go);", "")
+open(os.path.join(OUT, 'js/main.js'), 'w', encoding='utf-8').write(m)
+a = open(os.path.join(OUT, 'js/articles.js'), encoding='utf-8').read().replace('src=\\"/media/', 'src=\\"media/')
+open(os.path.join(OUT, 'js/articles.js'), 'w', encoding='utf-8').write(a)
+print('preview klaar:', OUT)

@@ -1,0 +1,359 @@
+{
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(llms.txt|llms-full.txt)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/portfolio-item/essent",
+      "destination": "/projecten/essent/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/essent/",
+      "destination": "/projecten/essent/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/achmea-multimerk-oplossingen",
+      "destination": "/projecten/achmea/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/achmea-multimerk-oplossingen/",
+      "destination": "/projecten/achmea/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/interpolis-online-team",
+      "destination": "/projecten/interpolis/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/interpolis-online-team/",
+      "destination": "/projecten/interpolis/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-new-propositions-team",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-new-propositions-team/",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/sns-redesign",
+      "destination": "/projecten/sns/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/sns-redesign/",
+      "destination": "/projecten/sns/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-app-team",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-app-team/",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/unive-digitale-producten",
+      "destination": "/projecten/unive/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/unive-digitale-producten/",
+      "destination": "/projecten/unive/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-retail-websites",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/eneco-retail-websites/",
+      "destination": "/projecten/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/ockto-design-system",
+      "destination": "/projecten/ockto-ds/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/ockto-design-system/",
+      "destination": "/projecten/ockto-ds/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/asn-zo-maakt-geld-gelukkig",
+      "destination": "/projecten/asn/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/asn-zo-maakt-geld-gelukkig/",
+      "destination": "/projecten/asn/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/triodos-hypotheekstraat",
+      "destination": "/projecten/triodos/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/triodos-hypotheekstraat/",
+      "destination": "/projecten/triodos/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/de-hypotheker-hypotheekdossier",
+      "destination": "/projecten/hypotheker/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/de-hypotheker-hypotheekdossier/",
+      "destination": "/projecten/hypotheker/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/regiobank-redesign",
+      "destination": "/projecten/regiobank/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/regiobank-redesign/",
+      "destination": "/projecten/regiobank/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/e-commerce-platform-van-gelder",
+      "destination": "/projecten/vangelder/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/e-commerce-platform-van-gelder/",
+      "destination": "/projecten/vangelder/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/salut-vgz-app-design",
+      "destination": "/projecten/salut/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/salut-vgz-app-design/",
+      "destination": "/projecten/salut/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/ockto-app-design-2",
+      "destination": "/projecten/ockto-app/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/ockto-app-design-2/",
+      "destination": "/projecten/ockto-app/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/midoffice-voor-hypotheken",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/midoffice-voor-hypotheken/",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/mdt-sport",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/mdt-sport/",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/ux-of-ui-design-wat-zijn-de-verschillen",
+      "destination": "/blog/ux-ui-visual-design/",
+      "permanent": true
+    },
+    {
+      "source": "/ux-of-ui-design-wat-zijn-de-verschillen/",
+      "destination": "/blog/ux-ui-visual-design/",
+      "permanent": true
+    },
+    {
+      "source": "/de-voordelen-van-een-design-system",
+      "destination": "/blog/design-system/",
+      "permanent": true
+    },
+    {
+      "source": "/de-voordelen-van-een-design-system/",
+      "destination": "/blog/design-system/",
+      "permanent": true
+    },
+    {
+      "source": "/waarom-is-een-consistente-huisstijl-belangrijk",
+      "destination": "/blog/huisstijl/",
+      "permanent": true
+    },
+    {
+      "source": "/waarom-is-een-consistente-huisstijl-belangrijk/",
+      "destination": "/blog/huisstijl/",
+      "permanent": true
+    },
+    {
+      "source": "/een-goede-navigatie-voor-meer-conversie-op-je-website",
+      "destination": "/blog/navigatie/",
+      "permanent": true
+    },
+    {
+      "source": "/een-goede-navigatie-voor-meer-conversie-op-je-website/",
+      "destination": "/blog/navigatie/",
+      "permanent": true
+    },
+    {
+      "source": "/customer-journey-map",
+      "destination": "/blog/customer-journey/",
+      "permanent": true
+    },
+    {
+      "source": "/customer-journey-map/",
+      "destination": "/blog/customer-journey/",
+      "permanent": true
+    },
+    {
+      "source": "/tutorial-hoe-ontwikkel-je-een-persona",
+      "destination": "/blog/persona/",
+      "permanent": true
+    },
+    {
+      "source": "/tutorial-hoe-ontwikkel-je-een-persona/",
+      "destination": "/blog/persona/",
+      "permanent": true
+    },
+    {
+      "source": "/een-nieuwe-huisstijl-hoe-pak-je-dat-aan",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/een-nieuwe-huisstijl-hoe-pak-je-dat-aan/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/waarom-veranderden-youtube-en-netflix-hun-logo",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/waarom-veranderden-youtube-en-netflix-hun-logo/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/stappenplan-website-gehackt",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/stappenplan-website-gehackt/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/geef-jouw-onderneming-een-succesvolle-start-infographic",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/geef-jouw-onderneming-een-succesvolle-start-infographic/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/de-effecten-van-kleurgebruik",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/de-effecten-van-kleurgebruik/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:c*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-item/",
+      "destination": "/projecten/",
+      "permanent": true
+    },
+    {
+      "source": "/welkom",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/welkom/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/kennismaken",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/kennismaken/",
+      "destination": "/contact/",
+      "permanent": true
+    }
+  ]
+}
