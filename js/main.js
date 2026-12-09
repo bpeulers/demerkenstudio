@@ -241,7 +241,7 @@ contact:()=>`
 <section class="kgrid">
  <div><h1 class="h1">${L(['Zin om','<span class="grad">kennis</span> te maken?'])}</h1>
  <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Op zoek naar een designer die met je meedenkt, de juiste vragen stelt en je klant centraal zet? Of heb je een vraag over een huisstijl of website? Neem gerust contact op.</p>
- <div class="clinks rv d3"><span class="label">Direct contact</span>
+ <div class="clinks rv d3"><div class="cme"><img src="/media/2612-bram-portret-home-bw5.webp" alt="Portret van Bram Peulers" width="88" height="88" decoding="async"><div><b>Bram Peulers</b><span>Eigenaar De Merkenstudio</span></div></div><span class="label">Direct contact</span>
   <span class="cloc">Kraailand 21, Hoogland (Amersfoort)</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
   <a class="ulink icl" style="align-self:flex-start" href="tel:+31630731062">${ICO.ph}Telefoon — 06 30 73 10 62</a>

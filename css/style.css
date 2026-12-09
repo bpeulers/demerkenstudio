@@ -660,3 +660,9 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .mmenu{gap:4px;padding-top:96px}
 .mmenu a:nth-child(7) span{transition-delay:.3s}.mmenu a:nth-child(8) span{transition-delay:.35s}
 @media (max-width:480px){.mmenu a{font-size:28px}}
+
+/* contact: foto in de kaart */
+.cme{display:flex;align-items:center;gap:16px;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.cme img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.cme b{display:block;font:400 clamp(20px,1.8vw,24px)/1.2 var(--serif);letter-spacing:-.01em}
+.cme span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
