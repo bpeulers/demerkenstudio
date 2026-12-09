@@ -87,7 +87,7 @@ window.VOORWAARDEN={versie:'9 december 2026',body:`
 
 <h3>Artikel 12 – Websites, hosting en onderhoud</h3>
 <ol>
-<li>Websites worden gebouwd met software van derden, zoals WordPress, Shopify, thema’s en plug-ins. Voor de werking, beschikbaarheid en updates daarvan is De Merkenstudio niet aansprakelijk.</li>
+<li>Voor domeinnaam en hosting maakt de opdrachtgever gebruik van diensten van derden, zoals een domeinregistrar en hostingpartij. Voor de werking en beschikbaarheid daarvan is De Merkenstudio niet aansprakelijk.</li>
 <li>Hosting en domeinnamen staan op naam van de opdrachtgever, tenzij anders afgesproken. De voorwaarden van de hosting- of domeinpartij gelden dan ook.</li>
 <li>Na oplevering is de opdrachtgever zelf verantwoordelijk voor de inhoud, updates, back-ups en beveiliging van de website, tenzij een onderhoudsabonnement is afgesloten.</li>
 <li>Een onderhoudsabonnement wordt aangegaan voor de afgesproken periode en wordt daarna stilzwijgend verlengd. Het abonnement is daarna maandelijks opzegbaar met een opzegtermijn van één maand.</li>

@@ -670,3 +670,4 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .skills .dchips li::before{width:5px;height:5px}
 .pkgs li::before{width:5px;height:5px;top:20px;left:1px}
 .cx ul li::before{width:5px;height:5px;top:21.5px;left:5px}
+.mmenu>a{line-height:1.55}

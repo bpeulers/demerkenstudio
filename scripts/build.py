@@ -115,7 +115,7 @@ def main():
 ## Diensten
 - [Product design (UX & UI)]({SITE}/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
 - [Huisstijl]({SITE}/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
-- [Websites]({SITE}/websites/): toegankelijke WordPress- en Shopify-websites, met training en onderhoud.
+- [Websites]({SITE}/websites/): snelle, toegankelijke websites, ontworpen in Figma en gebouwd met Claude, met hulp bij domeinnaam en hosting.
 - [AI-prototyping]({SITE}/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
 
 ## Projecten

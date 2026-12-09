@@ -34,7 +34,7 @@ const CAT={all:'Alle',apps:'Apps',web:'Websites',portal:'Portalen & dashboards',
 /* drie diensten van De Merkenstudio */
 const SVC=[['Product design (UX & UI)','Apps, websites en mijn omgevingen die aansluiten bij wat gebruikers echt nodig hebben. Van onderzoek en klantreizen tot prototypes, testen en een schaalbaar design system.','product'],
  ['Huisstijl','Een herkenbaar logo en een huisstijl die past bij de identiteit van je merk. Van visitekaartje en brochure tot een complete brand guide.','huisstijl'],
- ['Websites','Toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en die je eenvoudig zelf beheert, in WordPress of Shopify.','websites'],
+ ['Websites','Snelle, strakke en toegankelijke websites die goed vindbaar zijn in Google. Ontworpen in Figma, gebouwd met Claude.','websites'],
  ['AI-prototyping','In een paar weken van idee naar een werkend prototype in echte code, getest met echte gebruikers. Zo beslis je op basis van feedback in plaats van aannames.','ai']];
 
 const QUOTES=[['Bram is sterk in het vertalen van onze requirements naar mobile designs en heeft een goed oog voor ons product en visie.','Ockto','Opdrachtgever'],
@@ -155,24 +155,29 @@ ${gal('2306-brand-style',['1607-brandguid-melrose-2','2011-mdt'],'Huisstijlwerk 
 </div></section>${closer()}`,
 
 websites:()=>`
-${sphw(['Een website die','<span class="grad">werkt</span> voor je doelgroep.'],'Ik maak toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en eenvoudig te onderhouden. Technisch werk ik met WordPress of Shopify, in pakketten die passen bij jouw wensen.','2207-asn-desktop-2','Website voor ASN Bank op een laptop')}
+${sphw(['Een website die','<span class="grad">werkt</span> voor je doelgroep.'],'Ik ontwerp je website in Figma en bouw hem daarna met Claude. Zo krijg je een snelle, strakke en toegankelijke website die goed vindbaar is in Google. Zonder WordPress, zonder plug-ins en zonder gedoe met updates.','2207-asn-desktop-2','Website voor ASN Bank op een laptop')}
 <section class="sec"><div class="split">
- <div><h2 class="h2">${L(['Responsive en','<span class="grad">handige</span> plug-ins.'])}</h2></div>
- <div class="prose rv d1"><p>Een goede website geeft bezoekers de juiste informatie, is gebruiksvriendelijk en werkt op smartphone, tablet, laptop en desktop. De websites die ik bouw voldoen daaraan en zijn bovendien eenvoudig te beheren.</p>
- <p>Met handige plug-ins geef je je site extra beleving: je past makkelijk de look &amp; feel aan, vult zelf pagina’s met blogs en nieuws, en desgewenst koppel je er een webwinkel aan.</p>
- <h3 class="h3" style="margin-top:32px">Gebruiksvriendelijk en laagdrempelig</h3>
- <p>Voor de basisinstellingen heb je geen programmeerkennis nodig. Via een geïntegreerd CMS beheer je moeiteloos pagina’s, foto’s en artikelen, zodat jij je kunt richten op de inhoud.</p></div>
+ <div><h2 class="h2">${L(['Van ontwerp in Figma','tot <span class="grad">live website</span>.'])}</h2></div>
+ <div class="prose rv d1"><p>Elke website begint bij een ontwerp in Figma. Samen bepalen we de structuur, de pagina’s en de uitstraling. Je ziet precies hoe je website eruit komt te zien voordat er iets gebouwd wordt, en je feedback verwerk ik direct in het ontwerp.</p>
+ <p>Daarna bouw ik de website met Claude. Geen zwaar systeem met thema’s en plug-ins, maar een lichte website op maat: precies zoals ontworpen en geschikt voor smartphone, tablet, laptop en desktop.</p>
+ <h3 class="h3" style="margin-top:32px">Snel, veilig en zorgeloos</h3>
+ <p>Omdat er geen WordPress onder de motorkap zit, zijn er geen plug-ins die verouderen en geen updates die iets kapotmaken. De kans op hacks is veel kleiner en je website laadt razendsnel. Dat merken je bezoekers, en Google ook.</p></div>
 </div></section>
 ${gal('2207-vangelder-macbook',['2011-mdt2-e1605383258546','2212-unive-imac'],'Website ontworpen door De Merkenstudio')}
+<section class="sec"><div class="split">
+ <div><h2 class="h2">${L(['Domeinnaam','en <span class="grad">hosting</span>.'])}</h2></div>
+ <div class="prose rv d1"><p>Het enige wat je zelf aanschaft, is een domeinnaam en een hostingpakket. Die staan op jouw naam, dus je bent en blijft altijd eigenaar van je website.</p>
+ <p>Weet je niet waar je moet beginnen? Ik help je graag bij het kiezen en aanschaffen van een domeinnaam en hosting, en ik zet alles voor je klaar zodat je website live kan.</p></div>
+</div></section>
 <section class="sec">
  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Pakketten'])}</h2>
- ${pkgs([['01','Basis website',['WordPress-website met 1–3 pagina’s','Geschikt voor desktop, tablet & mobiel','SSL-installatie','Google Analytics-installatie']],['02','Standaard website',['WordPress-website met 4–7 pagina’s','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-installatie','Google Analytics-installatie']],['03','Uitgebreide website',['WordPress-website met 8+ pagina’s','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-installatie','Google Analytics-installatie','WordPress-training met tips & tricks']]])}
+ ${pkgs([['01','Basis website',['Website op maat met 1–3 pagina’s','Ontwerp in Figma','Geschikt voor desktop, tablet & mobiel','SSL-certificaat','Hulp bij domeinnaam & hosting']],['02','Standaard website',['Website op maat met 4–7 pagina’s','Ontwerp in Figma','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-certificaat','Hulp bij domeinnaam & hosting']],['03','Uitgebreide website',['Website op maat met 8+ pagina’s','Ontwerp in Figma','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-certificaat','Bezoekersstatistieken','Hulp bij domeinnaam & hosting']]])}
 </section>
 <section class="sec"><div class="split">
- <div class="prose rv"><span class="label">Training</span><h2 class="h2" style="margin:14px 0 24px">${L(['Online <span class="grad">trainingen</span>.'])}</h2>
- <p>Met trainingen en opdrachten leer ik je hoe je je website beheert, onderhoudt en verder ontwikkelt, online of op locatie. Je leert pagina’s aanmaken, teksten bewerken, foto’s uploaden, de juiste SEO-teksten instellen en kleine aanpassingen doen. Uiteraard is er ruimte voor vragen.</p></div>
+ <div class="prose rv"><span class="label">Aanpassingen</span><h2 class="h2" style="margin:14px 0 24px">${L(['Snel <span class="grad">aangepast</span>.'])}</h2>
+ <p>Wil je later iets veranderen, zoals nieuwe teksten, andere foto’s of een extra pagina? Dat regel ik snel voor je. Je hoeft zelf niets technisch bij te houden en geen systeem te leren.</p></div>
  <div class="prose rv d1"><span class="label">Onderhoud</span><h2 class="h2" style="margin:14px 0 24px">${L(['Onderhouds<span class="grad">abonnement</span>.'])}</h2>
- <p>Technisch onderhoud: WordPress-updates, monitoren op malware en virussen, back-ups en het oplossen van technische problemen.</p>
+ <p>Technisch onderhoud: de website in de gaten houden, back-ups bewaren en eventuele problemen oplossen.</p>
  <p>Algemeen onderhoud: advies over nieuwe content en aanpassingen, en hulp bij vernieuwingen zoals nieuwe pagina’s, een andere menustructuur of een aangepaste huisstijl.</p></div>
 </div></section>${closer()}`,
 
@@ -233,7 +238,7 @@ about:()=>`
 <section class="sec"><div class="media r169 rv"><div class="par"><img src="/media/2611-bram-peulers-brug.webp" alt="Bram Peulers op een houten brug in het bos" loading="lazy"></div></div></section>
 <section class="sec" style="padding-top:0"><div class="skills">
  <div class="rv"><h2 class="h3">Expertises</h2><ul class="sbars">${[['UX design',96],['UI design',94],['Design systems',92],['Prototyping',92],['User research & validatie',88],['Customer journeys',88],['Workshops & brainstormsessies',90],['Webtoegankelijkheid',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Sketch',94],['InDesign',94],['Illustrator',82],['Photoshop',78],['WordPress',82],['Shopify',72],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
+ <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Sketch',94],['InDesign',94],['Illustrator',82],['Photoshop',78],['Claude',94],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
@@ -308,7 +313,7 @@ const META={nl:{
   portfolio:'Projecten van De Merkenstudio voor Essent, Achmea, Interpolis, Eneco, SNS, ASN Bank en meer: apps, websites, portalen, design systems en huisstijlen.',
   product:'Product design (UX & UI) door De Merkenstudio: van onderzoek en klantreizen tot prototypes, testen en design systems. Inhuren als product designer of UX lead.',
   huisstijl:'Een nieuwe huisstijl of logo laten ontwerpen? De Merkenstudio ontwerpt herkenbare huisstijlen, drukwerk en brand guides. Bekijk de pakketten.',
-  websites:'Een nieuwe website laten maken? De Merkenstudio bouwt toegankelijke, goed vindbare WordPress- en Shopify-websites, met training en onderhoud.',
+  websites:'Een nieuwe website laten maken? De Merkenstudio ontwerpt je website in Figma en bouwt hem met Claude: snel, toegankelijk en goed vindbaar, met hulp bij domeinnaam en hosting.',
   ai:'AI-prototyping door De Merkenstudio: van idee naar een werkend prototype in echte code, getest met echte klanten. Met de Essent-app als voorbeeld.',
   voorwaarden:'De algemene voorwaarden van De Merkenstudio (Bram Peulers, KVK 88593541) voor opdrachten in product design, huisstijl, websites en AI-prototyping.',
   artikelen:'Blogs over product design, UX, huisstijlen, websites, design systems en prototypen met AI. Door Bram Peulers van De Merkenstudio.',
