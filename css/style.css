@@ -666,3 +666,7 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .cme img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
 .cme b{display:block;font:400 clamp(20px,1.8vw,24px)/1.2 var(--serif);letter-spacing:-.01em}
 .cme span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+/* bullets iets kleiner: 5px */
+.skills .dchips li::before{width:5px;height:5px}
+.pkgs li::before{width:5px;height:5px;top:20px;left:1px}
+.cx ul li::before{width:5px;height:5px;top:21.5px;left:5px}
