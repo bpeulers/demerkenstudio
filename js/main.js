@@ -61,7 +61,7 @@ home:()=>`
 <section class="hero">
   <h1 class="h1 split-in">${L(['Hi, ik ben Bram.','Ik ontwerp digitale','producten en <span class="grad">merken</span>.'])}</h1>
   <div class="facts">
-    <p class="avail rv"><i aria-hidden="true"></i>De Merkenstudio · freelance product designer</p>
+    <p class="avail rv"><i aria-hidden="true"></i>Freelance product designer</p>
     <div class="rv d1"><span class="label">Diensten</span>Product design (UX & UI), huisstijl en websites</div>
     <div class="rv d2"><span class="label">Aanpak</span>Onderzoek, ontwerp en testen met echte gebruikers</div>
     <div class="rv d3"><span class="label">Sectoren</span>Finance, energie, verzekeringen, zorg, e-commerce, retail & overheid</div>
