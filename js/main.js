@@ -34,7 +34,8 @@ const CAT={all:'Alle',apps:'Apps',web:'Websites',portal:'Portalen & dashboards',
 /* drie diensten van De Merkenstudio */
 const SVC=[['Product design (UX & UI)','Apps, websites en mijn omgevingen die aansluiten bij wat gebruikers echt nodig hebben. Van onderzoek en klantreizen tot prototypes, testen en een schaalbaar design system.','product'],
  ['Huisstijl','Een herkenbaar logo en een huisstijl die past bij de identiteit van je merk. Van visitekaartje en brochure tot een complete brand guide.','huisstijl'],
- ['Websites','Toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en die je eenvoudig zelf beheert, in WordPress of Shopify.','websites']];
+ ['Websites','Toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en die je eenvoudig zelf beheert, in WordPress of Shopify.','websites'],
+ ['AI-prototyping','In een paar weken van idee naar een werkend prototype in echte code, getest met echte gebruikers. Zo beslis je op basis van feedback in plaats van aannames.','ai']];
 
 const QUOTES=[['Bram is sterk in het vertalen van onze requirements naar mobile designs en heeft een goed oog voor ons product en visie.','Ockto','Opdrachtgever'],
  ['Bram denkt erg goed mee en komt met ideeën. Ook de nazorg is erg goed te noemen. Met andere woorden een aanrader!','Huygens & Groenevelt','Financieel advies'],
@@ -43,7 +44,7 @@ const QUOTES=[['Bram is sterk in het vertalen van onze requirements naar mobile 
 const ARTS=window.ARTICLES.nl;
 
 const closer=(cs)=>`<section class="closer"><p class="label rv">Interesse? Neem gerust contact op</p><a class="big" href="#contact" data-c="link">Kennismaken <em>→</em></a></section>
-<footer class="ftr"><p class="fnote">© De Merkenstudio · Hoogland (Amersfoort) · KVK 88593541</p><div class="soc"><a${ext(LI)}>${ICO.li}LinkedIn</a><a${ext(DR)}>${ICO.dr}Dribbble</a></div></footer>`;
+<footer class="ftr"><p class="fnote">© De Merkenstudio · Hoogland (Amersfoort) · KVK 88593541 · <a href="#voorwaarden">Algemene voorwaarden</a></p><div class="soc"><a${ext(LI)}>${ICO.li}LinkedIn</a><a${ext(DR)}>${ICO.dr}Dribbble</a></div></footer>`;
 
 const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data-c="view">${media(c.img,'r45',true,c.client+' — '+c.title)}<div class="meta"><b>${c.client} — ${c.title}</b><span class="mute">${c.year}</span></div><p>${c.short}</p><div class="tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div></a>`;
 
@@ -51,6 +52,8 @@ const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data
 const pkgs=(list,note)=>`<div class="svc pkgs">${list.map((p,i)=>`<div class="rv d${i%3+1}"><span class="label">${p[0]}</span><h3 class="h3">${p[1]}</h3><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="#contact" data-c="link">Neem contact op</a></div>`).join('')}</div>${note?`<p class="mute rv pnote">${note}</p>`:''}`;
 /* kop + beeld voor dienstpagina's */
 const sph=(lines,lead,img,alt)=>`<section class="ph sph"><h1 class="h1">${L(lines)}</h1><div class="sgrid"><p class="lead rv d2">${lead}</p><div class="spic rv d2">${media(img,'r45 pf',true,alt)}</div></div></section>`;
+const sphw=(lines,lead,img,alt,r='r169')=>`<section class="ph sphw"><h1 class="h1">${L(lines)}</h1><p class="lead rv d2">${lead}</p></section><section class="wide rv">${media(img,r+' pf',true,alt)}</section>`;
+const gal=(big,pair,alt,r2='r43')=>`<section class="gal"><div class="rv">${media(big,'r169 pf',true,alt)}</div><div class="gal2">${pair.map((k,i)=>`<div class="rv d${i+1}">${media(k,r2+' pf',true,alt)}</div>`).join('')}</div></section>`;
 const caseRow=(slugs)=>`<div class="slider wsl rv"><div class="strack" tabindex="0" aria-label="Cases">${slugs.map(s=>CASES.find(c=>c.slug===s)).filter(Boolean).map((c,i)=>card(c,i).replace('class="card rv','class="card wcard')).join('')}</div><div class="snav"><span class="label"><b class="sn">1</b> / ${slugs.length}</span><button class="sp" aria-label="Vorige case">←</button><button class="sx" aria-label="Volgende case">→</button></div></div>`;
 
 const V={
@@ -76,7 +79,7 @@ home:()=>`
 </section>
 <section class="sec">
   <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Wat ik doe'])}</h2>
-  <div class="svc">${SVC.map((s,i)=>`<a class="rv d${i%3+1}" href="#${s[2]}" data-c="link"><span class="label">0${i+1}</span><h3 class="h3">${s[0]}</h3><p>${s[1]}</p><span class="bmore">Meer over ${s[0].replace(/ \(.*\)/,'').toLowerCase()} <em>→</em></span></a>`).join('')}</div>
+  <div class="svc s4">${SVC.map((s,i)=>`<a class="rv d${i%3+1}" href="#${s[2]}" data-c="link"><span class="label">0${i+1}</span><h3 class="h3">${s[0]}</h3><p>${s[1]}</p><span class="bmore">Meer over ${s[0].replace(/ \(.*\)/,'').toLowerCase()} <em>→</em></span></a>`).join('')}</div>
   <div class="cta rv"><p class="h3" style="margin:0">Een idee voor een nieuw product, merk of website? <span class="grad">Laten we praten.</span></p><a class="btn" href="#contact" data-c="link">Neem contact op</a></div>
 </section>
 <section class="sec"><div class="split hab">
@@ -125,13 +128,13 @@ ${sph(['Product design','(UX & <span class="grad">UI</span>).'],'Als product des
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
 huisstijl:()=>`
-${sph(['Een huisstijl die je','merk tot <span class="grad">leven</span> brengt.'],'Een huisstijl is de visuele presentatie van je bedrijf en vaak de eerste kennismaking met potentiële klanten. Daarom moet hij aansluiten bij je identiteit en de juiste associaties oproepen.','1607-brandguid-melrose-2','Brand guide ontworpen door De Merkenstudio')}
+${sphw(['Een huisstijl die je','merk tot <span class="grad">leven</span> brengt.'],'Een huisstijl is de visuele presentatie van je bedrijf en vaak de eerste kennismaking met potentiële klanten. Daarom moet hij aansluiten bij je identiteit en de juiste associaties oproepen.','1512-fonts-1','Logo-ontwerp op een groot scherm')}
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Centraal: een','herkenbaar <span class="grad">logo</span>.'])}</h2></div>
  <div class="prose rv d1"><p>Een krachtig beeldmerk spreekt je doelgroep aan en gaat jarenlang mee. Het sluit aan bij de identiteit van je merk en is zorgvuldig doordacht. Zoek je een logo dat nét wat specialer is, of een nieuw visitekaartje om indruk te maken op je relaties? Ik vertaal je ideeën graag naar visuele en doeltreffende eindproducten.</p>
  <p>Aandacht voor detail en goed luisteren naar je wensen staan centraal. Het resultaat: een opvallend ontwerp en professioneel drukwerk, van advertenties en flyers tot complete brochures. Papiersoort, kleur, foto’s, tekst en lettertype: samen bepalen we wat je drukwerk moet uitstralen.</p></div>
 </div></section>
-<section class="cmedia"><div class="cgrid c3">${['2011-mdt','2212-unive-style-guide','1512-fonts-1'].map(k=>`<figure class="cimg sq rv" style="--r:1"><div class="media ok"><img src="/media/${k}.webp" alt="Huisstijlwerk van De Merkenstudio" loading="lazy" decoding="async" data-z></div></figure>`).join('')}</div></section>
+${gal('2306-brand-style',['1607-brandguid-melrose-2','2011-mdt'],'Huisstijlwerk van De Merkenstudio','r11')}
 <section class="sec">
  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Pakketten'])}</h2>
  ${pkgs([['01','Basis huisstijl',['Logopakket met bestanden voor online, social media en print','2 items naar keuze*']],['02','Standaard huisstijl',['Logopakket met bestanden voor online, social media en print','3 items naar keuze*','Brainstorm op de gewenste locatie']],['03','Uitgebreide huisstijl',['Logopakket met bestanden voor online, social media en print','4 items naar keuze*','Brainstorm op de gewenste locatie','Brand guide waarin de nieuwe huisstijl is vastgelegd']]],'* Bijvoorbeeld visitekaartjes, flyers, briefpapier, templates voor facturen en offertes, brochures of banners.')}
@@ -152,7 +155,7 @@ ${sph(['Een huisstijl die je','merk tot <span class="grad">leven</span> brengt.'
 </div></section>${closer()}`,
 
 websites:()=>`
-${sph(['Een website die','<span class="grad">werkt</span> voor je doelgroep.'],'Ik maak toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en eenvoudig te onderhouden. Technisch werk ik met WordPress of Shopify, in pakketten die passen bij jouw wensen.','2212-unive-imac','Website ontworpen door De Merkenstudio')}
+${sphw(['Een website die','<span class="grad">werkt</span> voor je doelgroep.'],'Ik maak toegankelijke, strakke en gebruiksvriendelijke websites die goed vindbaar zijn in Google en eenvoudig te onderhouden. Technisch werk ik met WordPress of Shopify, in pakketten die passen bij jouw wensen.','2207-asn-desktop-2','Website voor ASN Bank op een laptop')}
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Responsive en','<span class="grad">handige</span> plug-ins.'])}</h2></div>
  <div class="prose rv d1"><p>Een goede website geeft bezoekers de juiste informatie, is gebruiksvriendelijk en werkt op smartphone, tablet, laptop en desktop. De websites die ik bouw voldoen daaraan en zijn bovendien eenvoudig te beheren.</p>
@@ -160,7 +163,7 @@ ${sph(['Een website die','<span class="grad">werkt</span> voor je doelgroep.'],'
  <h3 class="h3" style="margin-top:32px">Gebruiksvriendelijk en laagdrempelig</h3>
  <p>Voor de basisinstellingen heb je geen programmeerkennis nodig. Via een geïntegreerd CMS beheer je moeiteloos pagina’s, foto’s en artikelen, zodat jij je kunt richten op de inhoud.</p></div>
 </div></section>
-<section class="cmedia"><div class="cgrid c3">${['2011-mdtsport','2207-vangelder-macbook-1','2208-asn-1'].map(k=>`<figure class="cimg sq rv" style="--r:1"><div class="media ok"><img src="/media/${k}.webp" alt="Website ontworpen door De Merkenstudio" loading="lazy" decoding="async" data-z></div></figure>`).join('')}</div></section>
+${gal('2207-vangelder-macbook',['2011-mdt2-e1605383258546','2212-unive-imac'],'Website ontworpen door De Merkenstudio')}
 <section class="sec">
  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Pakketten'])}</h2>
  ${pkgs([['01','Basis website',['WordPress-website met 1–3 pagina’s','Geschikt voor desktop, tablet & mobiel','SSL-installatie','Google Analytics-installatie']],['02','Standaard website',['WordPress-website met 4–7 pagina’s','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-installatie','Google Analytics-installatie']],['03','Uitgebreide website',['WordPress-website met 8+ pagina’s','Geschikt voor desktop, tablet & mobiel','Goed vindbaar in Google','SSL-installatie','Google Analytics-installatie','WordPress-training met tips & tricks']]])}
@@ -182,6 +185,34 @@ art:(a)=>{const rel=ARTS.filter(x=>x!==a).map((x,k)=>[x,(x.cat===a.cat?10:/desig
 <section class="ctext w1 atext"><div class="prose cx rv">${a.body}</div></section>
 <section class="wrap relart"><div class="head"><h2 class="h2">${L(['Meer <span class="grad">blogs</span>'])}</h2><a class="ulink rv" href="#artikelen">Alle blogs →</a></div>
 <div class="relgrid">${rel.map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${closer()}`},
+
+ai:()=>`
+${sphw(['Van idee naar een','<span class="grad">werkend</span> prototype.'],'Met AI zet ik een ontwerp in korte tijd om naar een prototype in echte code, met realistische data, interactie en varianten. Zo test je met klanten iets dat aanvoelt als het echte product, en beslis je op basis van feedback in plaats van aannames.','2611-essent-case2','Werkend prototype voor de app van Essent','r32')}
+<section class="sec"><div class="split">
+ <div><h2 class="h2">${L(['Wat is','<span class="grad">AI-prototyping</span>?'])}</h2></div>
+ <div class="prose rv d1"><p>Een klikbaar prototype in Figma is in feite een reeks plaatjes met klikbare vlakken. Voor veel flows werkt dat prima, maar zodra een ontwerp draait om data en interactie loop je tegen grenzen aan: testdeelnemers kunnen maar op één plek klikken, de data is statisch en elke variant kost dubbel werk.</p>
+ <p>Met AI maak ik van hetzelfde ontwerp een prototype in echte code, dat gewoon in de browser of op een telefoon draait. Figma blijft de basis voor structuur en details; AI bouwt daarop voort. Zo maak ik meerdere richtingen razendsnel tastbaar, zodat je team en je klanten er echt op kunnen reageren.</p></div>
+</div></section>
+<section class="wide vsec rv"><video src="/media/2611-essent-prototype-mockup.mp4" autoplay muted loop playsinline preload="metadata"></video><p class="vcap">Werkend prototype voor de app van Essent (concept)</p></section>
+<section class="sec"><div class="split hab">
+ <div class="rv">${media('2611-essent-1','r45 pf',true,'Essent-app met verbruiksgrafiek')}</div>
+ <div class="prose rv d1"><span class="label">Case · Essent</span><h2 class="h2" style="margin:14px 0 24px">${L(['Energie-inzicht','<span class="grad">testen</span> met klanten.'])}</h2>
+ <p>Bij Essent werk ik aan de klantreis I Use: de omgeving waarin klanten hun verbruik en opwekking terugzien, van live verbruik via de slimme meter tot zonnestroom en teruglevering. Informatie die snel complex wordt.</p>
+ <p>De schermen ontwierp ik eerst in Figma, met componenten uit het design system. Om te toetsen of klanten de grafieken en begrippen echt begrijpen, zette ik het ontwerp met AI om naar een prototype dat zich gedraagt als de echte app: tabs die de grafiek wisselen, data die overal klopt en varianten om te vergelijken.</p>
+ <a class="go" href="#case-essent" data-c="link"><i>↘</i>Bekijk de Essent-case</a></div>
+</div></section>
+<section class="sec">
+ <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Zo kun je me inzetten'])}</h2>
+ ${pkgs([['01','Prototype-sprint',['Eén vraag of flow, uitgewerkt tot werkend prototype','Gebouwd op je bestaande ontwerp of design system','Realistische data en interactie','Klaar om te delen via een link']],['02','Van idee naar getest prototype',['Workshop met team en beslissers','Meerdere richtingen als werkend prototype','Test met vijf tot acht klanten','Advies en gekozen richting, klaar voor development']],['03','Prototyping in je team',['Ik draai mee in één of meerdere productteams','Prototypes en tests als vast onderdeel van het werk','Je team leert zelf werken met AI-prototyping','Voor een paar weken tot een jaar of langer']]])}
+</section>
+<section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['Hoe ga ik te werk?'])}</h2><p class="mute rv" style="margin:0 0 40px">Een indicatief traject van een paar weken. Elke opdracht is anders; het ritme blijft.</p>
+ <ol class="steps">${['Samen scherp krijgen — een workshop met team en beslissers: wat is het probleem, voor wie, en wanneer is het een succes?','Snel tastbaar maken — met AI meerdere richtingen bouwen als werkend prototype.','Testen en kiezen — valideren met echte gebruikers en samen met beslissers een richting kiezen.','Vastleggen en overdragen — het gekozen concept uitwerken, klaar voor development.'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
+<section class="wrap relart"><div class="head"><h2 class="h2">${L(['Meer over <span class="grad">AI-prototyping</span>'])}</h2><a class="ulink rv" href="#artikelen">Alle blogs →</a></div>
+<div class="relgrid">${['prototype-figma-ai','prompts-figma-prototype','wanneer-geen-ai-prototype'].map(sl=>ARTS.find(x=>x.slug===sl)).filter(Boolean).map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${closer()}`,
+
+voorwaarden:()=>`
+<section class="ph aph"><span class="label rv">Versie ${(window.VOORWAARDEN||{}).versie||''}</span><h1 class="h1 ah1" style="margin-top:14px">${L(['Algemene','<span class="grad">voorwaarden</span>'])}</h1></section>
+<section class="ctext w1 atext avw"><div class="prose cx rv">${(window.VOORWAARDEN||{}).body||''}</div></section>${closer()}`,
 
 artikelen:()=>`
 <section class="ph"><h1 class="h1">${L(['Blog over design,','UX en <span class="grad">merken</span>.'])}</h1>
@@ -216,19 +247,19 @@ contact:()=>`
   <a class="ulink icl" style="align-self:flex-start" href="tel:+31630731062">${ICO.ph}Telefoon — 06 30 73 10 62</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
-  <span class="cloc mute">KVK 88593541 · <a class="ulink" href="/media/algemene-voorwaarden-de-merkenstudio.pdf" target="_blank" rel="noopener">Algemene voorwaarden</a></span>
+  <span class="cloc mute">KVK 88593541 · <a class="ulink" href="#voorwaarden">Algemene voorwaarden</a></span>
  </div></div>
  <form class="form rv d2" id="form" novalidate>
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Naam</span><input name="n" id="f-n" required placeholder="Je naam" autocomplete="name"></label>
   <label><span class="label">E-mail</span><input name="e" id="f-e" type="email" required placeholder="jij@bedrijf.nl" autocomplete="email"></label>
-  <label class="full"><span class="label">Onderwerp</span><select id="f-s"><option>Product design (UX & UI)</option><option>Huisstijl of logo</option><option>Nieuwe website</option><option>Onderhoud of training</option><option>Iets anders</option></select></label>
+  <label class="full"><span class="label">Onderwerp</span><select id="f-s"><option>Product design (UX & UI)</option><option>Huisstijl of logo</option><option>Nieuwe website</option><option>AI-prototyping</option><option>Onderhoud of training</option><option>Iets anders</option></select></label>
   <label class="full"><span class="label">Vraag of opmerking</span><textarea id="f-m" required placeholder="Vertel kort over je project, de planning of je vraag."></textarea></label>
   <div class="full"><button class="btn" type="submit" data-c="link">Verstuur bericht</button></div>
   <p class="note" id="note" role="status"></p>
  </form>
 </section>
-<footer class="ftr"><p class="fnote">© De Merkenstudio · Hoogland (Amersfoort) · KVK 88593541</p><div class="soc"><a${ext(LI)}>${ICO.li}LinkedIn</a><a${ext(DR)}>${ICO.dr}Dribbble</a></div></footer>`,
+<footer class="ftr"><p class="fnote">© De Merkenstudio · Hoogland (Amersfoort) · KVK 88593541 · <a href="#voorwaarden">Algemene voorwaarden</a></p><div class="soc"><a${ext(LI)}>${ICO.li}LinkedIn</a><a${ext(DR)}>${ICO.dr}Dribbble</a></div></footer>`,
 
 case:(c)=>{const i=CD.indexOf(c),n=CD[(i+1)%CD.length];
  const R=k=>{const d=DIMS[k]||[4,3];return (d[0]/d[1]).toFixed(4)};
@@ -262,12 +293,12 @@ const STR={
  nl:{nav_portfolio:'Projecten',nav_art:'Blog',nav_about:'Over mij',sub:'Freelance product designer (UX & UI)',mtag:'Product design · Huisstijl · Websites',close:'Sluiten ✕',
   view:'Bekijk',zoom:'Vergroot',lbCase:'Dit project is uitgewerkt als volledige case, met uitdaging, aanpak en resultaat.',lbArch:n=>'Een ontwerp voor '+n+' uit mijn archief.',lbRead:'Lees de case',
   fErr:'Vul je naam, een geldig e-mailadres en je vraag in.',fBusy:'Bezig met versturen…',fOk:n=>'Bedankt, '+n+'! Je bericht is verstuurd. Ik neem zo snel mogelijk contact met je op.',fFail:'Versturen lukte niet. Mail je bericht direct naar <a class="ulink" href="mailto:'+MAIL+'">'+MAIL+'</a>.',fSubj:'Nieuw bericht via demerkenstudio.nl',
-  menu:'Menu openen',titles:{home:'Freelance product designer (UX & UI)',portfolio:'Projecten',product:'Product design (UX & UI)',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Kennismaken'}}
+  menu:'Menu openen',titles:{home:'Freelance product designer (UX & UI)',ai:'AI-prototyping',voorwaarden:'Algemene voorwaarden',portfolio:'Projecten',product:'Product design (UX & UI)',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Kennismaken'}}
 };
 STR.en=STR.nl;
 let S=STR.nl;
 const SITE='https://demerkenstudio.nl';
-const SEG={nl:{home:'',portfolio:'projecten',product:'product-design',huisstijl:'huisstijl',websites:'websites',artikelen:'blog',about:'over-mij',contact:'contact'}};
+const SEG={nl:{home:'',portfolio:'projecten',product:'product-design',huisstijl:'huisstijl',websites:'websites',ai:'ai-prototyping',artikelen:'blog',about:'over-mij',contact:'contact',voorwaarden:'algemene-voorwaarden'}};
 SEG.en=SEG.nl;
 const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'projecten/'+h.slice(5):h.startsWith('art-')?'blog/'+h.slice(4):(SEG.nl[h]??''); return '/'+(p?p+'/':''); };
 const hl=r=>pathOf(LANG,r);
@@ -278,11 +309,13 @@ const META={nl:{
   product:'Product design (UX & UI) door De Merkenstudio: van onderzoek en klantreizen tot prototypes, testen en design systems. Inhuren als product designer of UX lead.',
   huisstijl:'Een nieuwe huisstijl of logo laten ontwerpen? De Merkenstudio ontwerpt herkenbare huisstijlen, drukwerk en brand guides. Bekijk de pakketten.',
   websites:'Een nieuwe website laten maken? De Merkenstudio bouwt toegankelijke, goed vindbare WordPress- en Shopify-websites, met training en onderhoud.',
+  ai:'AI-prototyping door De Merkenstudio: van idee naar een werkend prototype in echte code, getest met echte klanten. Met de Essent-app als voorbeeld.',
+  voorwaarden:'De algemene voorwaarden van De Merkenstudio (Bram Peulers, KVK 88593541) voor opdrachten in product design, huisstijl, websites en AI-prototyping.',
   artikelen:'Blogs over product design, UX, huisstijlen, websites, design systems en prototypen met AI. Door Bram Peulers van De Merkenstudio.',
   about:'Bram Peulers is het gezicht achter De Merkenstudio: freelance product designer (UX & UI) uit Amersfoort met ruim tien jaar ervaring.',
   contact:'Kennismaken met De Merkenstudio? Neem contact op met Bram Peulers uit Hoogland (Amersfoort) over product design, een huisstijl of een nieuwe website.'}};
 META.en=META.nl;
-const FULL={nl:{home:'De Merkenstudio — Freelance product designer (UX & UI)',portfolio:'Projecten — De Merkenstudio',product:'Product design (UX & UI) — De Merkenstudio',huisstijl:'Huisstijl laten ontwerpen — De Merkenstudio',websites:'Website laten maken — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Kennismaken — De Merkenstudio'}};
+const FULL={nl:{home:'De Merkenstudio — Freelance product designer (UX & UI)',portfolio:'Projecten — De Merkenstudio',product:'Product design (UX & UI) — De Merkenstudio',huisstijl:'Huisstijl laten ontwerpen — De Merkenstudio',websites:'Website laten maken — De Merkenstudio',ai:'AI-prototyping — van idee naar werkend prototype | De Merkenstudio',voorwaarden:'Algemene voorwaarden — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Kennismaken — De Merkenstudio'}};
 FULL.en=FULL.nl;
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };
 const setTag=(sel,make)=>{ let el=document.head.querySelector(sel); if(!el){ el=make(); document.head.appendChild(el); } return el; };

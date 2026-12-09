@@ -6,6 +6,7 @@
 - [Product design (UX & UI)](https://demerkenstudio.nl/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
 - [Huisstijl](https://demerkenstudio.nl/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
 - [Websites](https://demerkenstudio.nl/websites/): toegankelijke WordPress- en Shopify-websites, met training en onderhoud.
+- [AI-prototyping](https://demerkenstudio.nl/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
 
 ## Projecten
 - [Essent — Digitale klantreizen I Use & I Pay](https://demerkenstudio.nl/projecten/essent/): UX designer, 2026 – nu.

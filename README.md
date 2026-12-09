@@ -35,4 +35,4 @@ python3 scripts/build.py
 
 ## Nog toevoegen
 
-- `media/algemene-voorwaarden-de-merkenstudio.pdf` (de algemene voorwaarden; nu nog te vinden op de oude WordPress-site).
+- (algemene voorwaarden staan nu als pagina op /algemene-voorwaarden/)

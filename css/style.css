@@ -589,7 +589,7 @@ html{transition:background-color .4s}
 
 /* ===== De Merkenstudio — aanvullingen ===== */
 /* logo is breder (De Merkenstudio): cirkelrand rond het beeldmerk herberekend */
-.logo::before{left:.0994%;width:19.09%}
+.logo::before{left:.1026%;width:19.72%}
 /* zes menu-items: eerder overschakelen naar het hamburgermenu */
 @media (max-width:1180px){
   .hdr.solid{background:var(--bg);box-shadow:0 1px 0 var(--line)}
@@ -627,3 +627,31 @@ html{transition:background-color .4s}
 .cx ul li::before{width:8px;height:8px;border-radius:50%;left:4px;top:20px;background:var(--a2)}
 /* bullets: donker, in de kleur van de tekst */
 .skills .dchips li::before,.pkgs li::before,.cx ul li::before{background:currentColor}
+/* brede visuals op dienstpagina's */
+.sphw{padding-bottom:clamp(28px,3vw,44px)}
+.sphw .lead{max-width:40em}
+section.wide{padding:0 var(--pad)}
+section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
+.gal{padding:clamp(56px,7vw,110px) var(--pad);display:grid;gap:clamp(14px,1.6vw,22px)}
+.gal2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.cmedia.wide{padding:clamp(28px,4vw,56px) var(--pad)}
+.cvid.big video{border-radius:clamp(16px,2vw,28px)!important}
+.cvid.big figcaption{padding:0}
+@media (max-width:720px){.gal2{grid-template-columns:minmax(0,1fr)}}
+/* vier diensten op de homepage: 2 x 2 */
+.svc.s4{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:720px){.svc.s4{grid-template-columns:minmax(0,1fr)}}
+/* zeven menu-items: hamburgermenu tot 1320px */
+@media (max-width:1320px){
+  .hdr.solid{background:var(--bg);box-shadow:0 1px 0 var(--line)}
+  .nav,.hdr .btn{display:none}.hdr{gap:8px}.burger{display:block;margin-left:0}.hdr>.theme{width:44px;height:44px;margin-left:auto}.hdr>.theme svg{width:19px;height:19px}
+}
+@media (min-width:1321px) and (max-width:1480px){.nav{gap:18px}}
+/* voorwaarden */
+.avw .cx h3{font:500 18px/1.35 var(--sans);margin:40px 0 8px;color:var(--ink)}
+.avw .cx>p:first-child{font:300 clamp(19px,1.6vw,22px)/1.5 var(--serif)}
+.ftr .fnote a{text-decoration:underline;text-underline-offset:.18em}
+
+.vsec{padding-top:clamp(28px,4vw,56px)!important;padding-bottom:clamp(28px,4vw,56px)!important}
+.vsec video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:clamp(16px,2vw,28px);background:#000}
+.vcap{margin:12px 0 0;font-size:13px;color:var(--mute);font-style:italic}

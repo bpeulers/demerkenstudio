@@ -354,6 +354,16 @@
       "source": "/kennismaken/",
       "destination": "/contact/",
       "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2019/11/Algemene-voorwaarden_de_merkenstudio.pdf",
+      "destination": "/algemene-voorwaarden/",
+      "permanent": true
+    },
+    {
+      "source": "/media/algemene-voorwaarden-de-merkenstudio.pdf",
+      "destination": "/algemene-voorwaarden/",
+      "permanent": true
     }
   ]
 }

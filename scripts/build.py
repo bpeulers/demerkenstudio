@@ -17,8 +17,8 @@ SITE = 'https://demerkenstudio.nl'
 TEMPLATE = open(os.path.join(ROOT, 'scripts/template.html'), encoding='utf-8').read()
 CHROME = os.environ.get('CHROME') or ('/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None)
 
-SEG = {'home': '', 'portfolio': 'projecten', 'product': 'product-design', 'huisstijl': 'huisstijl', 'websites': 'websites',
-       'artikelen': 'blog', 'about': 'over-mij', 'contact': 'contact'}
+SEG = {'home': '', 'portfolio': 'projecten', 'product': 'product-design', 'huisstijl': 'huisstijl', 'websites': 'websites', 'ai': 'ai-prototyping',
+       'artikelen': 'blog', 'about': 'over-mij', 'contact': 'contact', 'voorwaarden': 'algemene-voorwaarden'}
 
 def path_of(l, h):
     p = 'projecten/' + h[5:] if h.startswith('case-') else ('blog/' + h[4:] if h.startswith('art-') else SEG[h])
@@ -116,6 +116,7 @@ def main():
 - [Product design (UX & UI)]({SITE}/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
 - [Huisstijl]({SITE}/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
 - [Websites]({SITE}/websites/): toegankelijke WordPress- en Shopify-websites, met training en onderhoud.
+- [AI-prototyping]({SITE}/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
 
 ## Projecten
 """ + '\n'.join(f"- [{c['client']} — {c['title']}]({SITE}{path_of('nl', 'case-' + c['slug'])}): {c['role']}, {c['period']}." for c in cd['nl']) + '\n\n## Blog\n' + '\n'.join(f"- [{a['title']}]({SITE}{path_of('nl', 'art-' + a['slug'])}): {a['summary']}" for a in cd['arts']['nl']) + """
