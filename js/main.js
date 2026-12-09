@@ -343,7 +343,7 @@ function setHead(r,h){
   if(r.c) crumbs.push({'@type':'ListItem',position:3,name:r.c.client+' — '+r.c.title,item:url});
   const g=[{'@type':'WebPage','@id':url,url,name:r.full,description:r.desc,inLanguage:LANG,isPartOf:{'@id':SITE+'/#website'},about:{'@id':SITE+'/#person'}},{'@type':'BreadcrumbList',itemListElement:crumbs}];
   if(r.c) g.push({'@type':'CreativeWork',name:r.c.client+' — '+r.c.title,description:r.desc,url,image:SITE+'/media/'+r.c.thumb+'.webp',creator:{'@id':SITE+'/#person'},inLanguage:LANG,temporalCoverage:r.c.period,keywords:[r.c.role,r.c.cat.split(' ').map(x=>CAT[x]).join(', '),r.c.client].join(', ')});
-  if(r.a) g.push({'@type':'Article',headline:r.a.title,description:r.desc,url,mainEntityOfPage:url,image:SITE+'/media/'+r.a.img+'.webp',author:{'@id':SITE+'/#person'},publisher:{'@id':SITE+'/#person'},inLanguage:LANG,articleSection:r.a.cat});
+  if(r.a) g.push({'@type':'Article',headline:r.a.title,description:r.desc,url,mainEntityOfPage:url,image:SITE+'/media/'+r.a.img+'.webp',author:{'@id':SITE+'/#person'},publisher:{'@id':SITE+'/#business'},inLanguage:LANG,articleSection:r.a.cat});
   if(FAQ[h]) g.push({'@type':'FAQPage',mainEntity:FAQ[h].map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))});
   if(SVCLD[h]) g.push({'@type':'Service',name:SVCLD[h],serviceType:SVCLD[h],description:r.desc,url,provider:{'@id':SITE+'/#business'},areaServed:[{'@type':'City',name:'Amersfoort'},{'@type':'AdministrativeArea',name:'Utrecht'},{'@type':'Country',name:'Nederland'}]});
   ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':g});
