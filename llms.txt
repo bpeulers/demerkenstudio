@@ -3,46 +3,46 @@
 > De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. 15 jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
-- [Product design (UX & UI)](https://demerkenstudio.nl/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
-- [Huisstijl](https://demerkenstudio.nl/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
-- [Websites](https://demerkenstudio.nl/websites/): snelle, toegankelijke websites, ontworpen in Figma en gebouwd met Claude, met hulp bij domeinnaam en hosting.
-- [AI-prototyping](https://demerkenstudio.nl/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
+- [Product design (UX & UI)](https://www.demerkenstudio.nl/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
+- [Huisstijl](https://www.demerkenstudio.nl/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
+- [Websites](https://www.demerkenstudio.nl/websites/): snelle, toegankelijke websites, ontworpen in Figma en gebouwd met Claude, met hulp bij domeinnaam en hosting.
+- [AI-prototyping](https://www.demerkenstudio.nl/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
 
 ## Projecten
-- [Essent — Digitale klantreizen I Use & I Pay](https://demerkenstudio.nl/projecten/essent/): UX designer, 2026 – nu.
-- [Achmea — Multimerk oplossingen](https://demerkenstudio.nl/projecten/achmea/): UX designer, 2025 – 2026.
-- [Interpolis — Online Team](https://demerkenstudio.nl/projecten/interpolis/): UX designer, 2024 – 2025.
-- [Eneco — App, websites & nieuwe proposities](https://demerkenstudio.nl/projecten/eneco/): Product designer, 2023 – 2024.
-- [SNS — Redesign](https://demerkenstudio.nl/projecten/sns/): UX / UI designer, 2022 – 2023.
-- [Univé — Digitale producten](https://demerkenstudio.nl/projecten/unive/): UX designer, 2022.
-- [Ockto — Design system](https://demerkenstudio.nl/projecten/ockto-ds/): UX designer, 2022.
-- [ASN Bank — Platform ‘Zo maakt geld gelukkig’](https://demerkenstudio.nl/projecten/asn/): UX designer, 2021 – 2022.
-- [Triodos — Hypotheekstraat](https://demerkenstudio.nl/projecten/triodos/): UX/UI designer, 2020.
-- [De Hypotheker — Hypotheekdossier](https://demerkenstudio.nl/projecten/hypotheker/): Visual designer, 2020.
-- [RegioBank — Optimalisatie website](https://demerkenstudio.nl/projecten/regiobank/): UX/UI designer, 2021 – 2022.
-- [Van Gelder — E-commerce platform](https://demerkenstudio.nl/projecten/vangelder/): UX designer, 2017.
-- [Salut (VGZ) — App design](https://demerkenstudio.nl/projecten/salut/): Visual designer, 2020.
-- [Ockto — App design](https://demerkenstudio.nl/projecten/ockto-app/): UX designer, 2022.
+- [Essent — Digitale klantreizen I Use & I Pay](https://www.demerkenstudio.nl/projecten/essent/): UX designer, 2026 – nu.
+- [Achmea — Multimerk oplossingen](https://www.demerkenstudio.nl/projecten/achmea/): UX designer, 2025 – 2026.
+- [Interpolis — Online Team](https://www.demerkenstudio.nl/projecten/interpolis/): UX designer, 2024 – 2025.
+- [Eneco — App, websites & nieuwe proposities](https://www.demerkenstudio.nl/projecten/eneco/): Product designer, 2023 – 2024.
+- [SNS — Redesign](https://www.demerkenstudio.nl/projecten/sns/): UX / UI designer, 2022 – 2023.
+- [Univé — Digitale producten](https://www.demerkenstudio.nl/projecten/unive/): UX designer, 2022.
+- [Ockto — Design system](https://www.demerkenstudio.nl/projecten/ockto-ds/): UX designer, 2022.
+- [ASN Bank — Platform ‘Zo maakt geld gelukkig’](https://www.demerkenstudio.nl/projecten/asn/): UX designer, 2021 – 2022.
+- [Triodos — Hypotheekstraat](https://www.demerkenstudio.nl/projecten/triodos/): UX/UI designer, 2020.
+- [De Hypotheker — Hypotheekdossier](https://www.demerkenstudio.nl/projecten/hypotheker/): Visual designer, 2020.
+- [RegioBank — Optimalisatie website](https://www.demerkenstudio.nl/projecten/regiobank/): UX/UI designer, 2021 – 2022.
+- [Van Gelder — E-commerce platform](https://www.demerkenstudio.nl/projecten/vangelder/): UX designer, 2017.
+- [Salut (VGZ) — App design](https://www.demerkenstudio.nl/projecten/salut/): Visual designer, 2020.
+- [Ockto — App design](https://www.demerkenstudio.nl/projecten/ockto-app/): UX designer, 2022.
 
 ## Blog
-- [Van Figma naar AI-prototype: zo test je sneller met echte klanten](https://demerkenstudio.nl/blog/prototype-figma-ai/): Hoe je een Figma-ontwerp met AI omzet naar een werkend prototype en dat test met echte klanten. Met het Essent-prototype als voorbeeld.
-- [Vijf prompts om een Figma-ontwerp tot leven te brengen](https://demerkenstudio.nl/blog/prompts-figma-prototype/): Vijf prompts waarmee je een statisch Figma-ontwerp met AI omzet naar een werkend prototype.
-- [Ontwerpen voor AI-functies: vertrouwen, uitleg en controle](https://demerkenstudio.nl/blog/ai-functies-ontwerpen/): Hoe ontwerp je AI-functies die gebruikers begrijpen, vertrouwen en zelf kunnen bijsturen? Drie principes.
-- [Wanneer een AI-prototype juist níet de beste keuze is](https://demerkenstudio.nl/blog/wanneer-geen-ai-prototype/): AI-prototypes zijn krachtig, maar niet altijd de juiste stap. Wanneer kun je beter schetsen of in Figma blijven?
-- [Usability testen met 8 klanten: zo haal je er het meeste uit](https://demerkenstudio.nl/blog/usability-testen-8-klanten/): Met acht deelnemers vind je de belangrijkste problemen. Zo bereid je een test voor, voer je hem uit en verwerk je de resultaten.
-- [Van testinzicht naar besluit: zo krijg je beslissers mee](https://demerkenstudio.nl/blog/van-testinzicht-naar-besluit/): Onderzoek is pas waardevol als het tot een besluit leidt. Zo presenteer je bevindingen waar beslissers direct mee verder kunnen.
-- [Werken binnen een bestaand design system als freelancer](https://demerkenstudio.nl/blog/design-system-als-freelancer/): Als freelancer stap je vaak in bij een organisatie met een eigen design system. Zo ben je snel productief en blijf je consistent.
-- [Multi-brand design: één flow, verschillende identiteiten](https://demerkenstudio.nl/blog/multi-brand-design/): Hoe ontwerp je één oplossing voor meerdere merken, elk met een eigen uitstraling? Lessen uit mijn werk voor Achmea.
-- [De overdracht naar development: zo voorkom je verrassingen](https://demerkenstudio.nl/blog/overdracht-naar-development/): Een goed ontwerp kan alsnog misgaan bij de bouw. Zo zorg je voor een soepele overdracht naar development.
-- [UX, UI of visual design: wat zijn de verschillen?](https://demerkenstudio.nl/blog/ux-ui-visual-design/): De termen worden vaak door elkaar gebruikt. Een heldere uitleg van drie verschillende vakgebieden.
-- [De voordelen van een design system](https://demerkenstudio.nl/blog/design-system/): Hoe een design system organisaties helpt hun digitale producten consistent te houden.
-- [Waarom is een consistente huisstijl belangrijk?](https://demerkenstudio.nl/blog/huisstijl/): Herkenbaarheid bouwt vertrouwen. Waarom consistentie loont voor elk merk.
-- [Een slimme navigatie voor meer conversie op je website](https://demerkenstudio.nl/blog/navigatie/): Een duidelijke navigatiestructuur helpt bezoekers vinden wat ze zoeken — en verhoogt de conversie.
-- [Hoe breng je een customer journey in kaart?](https://demerkenstudio.nl/blog/customer-journey/): Een tutorial om de reis van je klant vóór, tijdens en na de aankoop zichtbaar te maken.
-- [Hoe ontwikkel je een persona?](https://demerkenstudio.nl/blog/persona/): Zo zet je de klant écht centraal in je project, met een persona als vertrekpunt.
+- [Van Figma naar AI-prototype: zo test je sneller met echte klanten](https://www.demerkenstudio.nl/blog/prototype-figma-ai/): Hoe je een Figma-ontwerp met AI omzet naar een werkend prototype en dat test met echte klanten. Met het Essent-prototype als voorbeeld.
+- [Vijf prompts om een Figma-ontwerp tot leven te brengen](https://www.demerkenstudio.nl/blog/prompts-figma-prototype/): Vijf prompts waarmee je een statisch Figma-ontwerp met AI omzet naar een werkend prototype.
+- [Ontwerpen voor AI-functies: vertrouwen, uitleg en controle](https://www.demerkenstudio.nl/blog/ai-functies-ontwerpen/): Hoe ontwerp je AI-functies die gebruikers begrijpen, vertrouwen en zelf kunnen bijsturen? Drie principes.
+- [Wanneer een AI-prototype juist níet de beste keuze is](https://www.demerkenstudio.nl/blog/wanneer-geen-ai-prototype/): AI-prototypes zijn krachtig, maar niet altijd de juiste stap. Wanneer kun je beter schetsen of in Figma blijven?
+- [Usability testen met 8 klanten: zo haal je er het meeste uit](https://www.demerkenstudio.nl/blog/usability-testen-8-klanten/): Met acht deelnemers vind je de belangrijkste problemen. Zo bereid je een test voor, voer je hem uit en verwerk je de resultaten.
+- [Van testinzicht naar besluit: zo krijg je beslissers mee](https://www.demerkenstudio.nl/blog/van-testinzicht-naar-besluit/): Onderzoek is pas waardevol als het tot een besluit leidt. Zo presenteer je bevindingen waar beslissers direct mee verder kunnen.
+- [Werken binnen een bestaand design system als freelancer](https://www.demerkenstudio.nl/blog/design-system-als-freelancer/): Als freelancer stap je vaak in bij een organisatie met een eigen design system. Zo ben je snel productief en blijf je consistent.
+- [Multi-brand design: één flow, verschillende identiteiten](https://www.demerkenstudio.nl/blog/multi-brand-design/): Hoe ontwerp je één oplossing voor meerdere merken, elk met een eigen uitstraling? Lessen uit mijn werk voor Achmea.
+- [De overdracht naar development: zo voorkom je verrassingen](https://www.demerkenstudio.nl/blog/overdracht-naar-development/): Een goed ontwerp kan alsnog misgaan bij de bouw. Zo zorg je voor een soepele overdracht naar development.
+- [UX, UI of visual design: wat zijn de verschillen?](https://www.demerkenstudio.nl/blog/ux-ui-visual-design/): De termen worden vaak door elkaar gebruikt. Een heldere uitleg van drie verschillende vakgebieden.
+- [De voordelen van een design system](https://www.demerkenstudio.nl/blog/design-system/): Hoe een design system organisaties helpt hun digitale producten consistent te houden.
+- [Waarom is een consistente huisstijl belangrijk?](https://www.demerkenstudio.nl/blog/huisstijl/): Herkenbaarheid bouwt vertrouwen. Waarom consistentie loont voor elk merk.
+- [Een slimme navigatie voor meer conversie op je website](https://www.demerkenstudio.nl/blog/navigatie/): Een duidelijke navigatiestructuur helpt bezoekers vinden wat ze zoeken — en verhoogt de conversie.
+- [Hoe breng je een customer journey in kaart?](https://www.demerkenstudio.nl/blog/customer-journey/): Een tutorial om de reis van je klant vóór, tijdens en na de aankoop zichtbaar te maken.
+- [Hoe ontwikkel je een persona?](https://www.demerkenstudio.nl/blog/persona/): Zo zet je de klant écht centraal in je project, met een persona als vertrekpunt.
 
 ## Meer informatie
-- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://demerkenstudio.nl/llms-full.txt)
+- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://www.demerkenstudio.nl/llms-full.txt)
 
 ## Contact
 - E-mail: info@demerkenstudio.nl

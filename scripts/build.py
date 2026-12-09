@@ -13,7 +13,7 @@ import asyncio, html, json, os, re, socketserver, threading, http.server, subpro
 from playwright.async_api import async_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://demerkenstudio.nl'
+SITE = 'https://www.demerkenstudio.nl'
 TEMPLATE = open(os.path.join(ROOT, 'scripts/template.html'), encoding='utf-8').read()
 CHROME = os.environ.get('CHROME') or ('/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None)
 
@@ -122,7 +122,7 @@ def main():
 """ + '\n'.join(f"- [{c['client']} — {c['title']}]({SITE}{path_of('nl', 'case-' + c['slug'])}): {c['role']}, {c['period']}." for c in cd['nl']) + '\n\n## Blog\n' + '\n'.join(f"- [{a['title']}]({SITE}{path_of('nl', 'art-' + a['slug'])}): {a['summary']}" for a in cd['arts']['nl']) + """
 
 ## Meer informatie
-- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://demerkenstudio.nl/llms-full.txt)
+- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://www.demerkenstudio.nl/llms-full.txt)
 
 ## Contact
 - E-mail: info@demerkenstudio.nl

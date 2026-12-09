@@ -302,7 +302,7 @@ const STR={
 };
 STR.en=STR.nl;
 let S=STR.nl;
-const SITE='https://demerkenstudio.nl';
+const SITE='https://www.demerkenstudio.nl';
 const SEG={nl:{home:'',portfolio:'projecten',product:'product-design',huisstijl:'huisstijl',websites:'websites',ai:'ai-prototyping',artikelen:'blog',about:'over-mij',contact:'contact',voorwaarden:'algemene-voorwaarden'}};
 SEG.en=SEG.nl;
 const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'projecten/'+h.slice(5):h.startsWith('art-')?'blog/'+h.slice(4):(SEG.nl[h]??''); return '/'+(p?p+'/':''); };

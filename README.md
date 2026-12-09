@@ -1,6 +1,6 @@
 # De Merkenstudio — website
 
-Statische website (HTML, CSS en JavaScript) voor https://demerkenstudio.nl, in dezelfde stijl en met dezelfde techniek als www.brampeulers.com.
+Statische website (HTML, CSS en JavaScript) voor https://www.demerkenstudio.nl, in dezelfde stijl en met dezelfde techniek als www.brampeulers.com.
 
 ## Pagina's
 

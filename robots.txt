@@ -35,4 +35,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://demerkenstudio.nl/sitemap.xml
+Sitemap: https://www.demerkenstudio.nl/sitemap.xml
