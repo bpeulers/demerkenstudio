@@ -893,3 +893,64 @@ Zodra je de persona’s hebt uitgewerkt ben je toe aan de laatste stap: het besc
 
 ### Hulp nodig?
 Heb je hulp nodig bij het maken van een persona? Neem gerust contact op.
+
+
+## Veelgestelde vragen
+
+### Websites (https://demerkenstudio.nl/websites/)
+**Wat kost een website laten maken?**
+Dat hangt af van het aantal pagina’s en je wensen. Ik werk met drie pakketten: een basis website (1–3 pagina’s), een standaard website (4–7 pagina’s) en een uitgebreide website (8+ pagina’s). Neem contact op voor een offerte op maat.
+
+**Met welke tools maak je de website?**
+Ik ontwerp je website eerst in Figma, zodat je precies ziet hoe hij eruit komt te zien. Daarna bouw ik hem met Claude. Ik werk niet met WordPress of plug-ins, waardoor je website snel, veilig en onderhoudsarm is.
+
+**Moet ik zelf een domeinnaam en hosting regelen?**
+Ja, je schaft zelf een domeinnaam en een hostingpakket aan. Die staan op jouw naam, zodat je altijd eigenaar blijft van je website. Ik help je graag bij het kiezen en aanschaffen, en zet alles voor je klaar.
+
+**Kan ik mijn website later nog laten aanpassen?**
+Zeker. Nieuwe teksten, andere foto’s of een extra pagina regel ik snel voor je. Je hoeft zelf geen systeem te leren of technische updates bij te houden.
+
+**Is mijn website goed vindbaar in Google en AI-tools?**
+Ja. Ik bouw snelle websites met nette code, goede paginatitels en beschrijvingen, een sitemap en gestructureerde gegevens. Daardoor begrijpen Google én AI-zoekmachines zoals ChatGPT en Perplexity waar je website over gaat.
+
+**Waar zit De Merkenstudio?**
+In Hoogland, bij Amersfoort. Ik werk voor ondernemers in de regio Amersfoort en Utrecht en in de rest van Nederland, online of op locatie.
+
+### Huisstijl (https://demerkenstudio.nl/huisstijl/)
+**Wat zit er in een huisstijl?**
+Een complete huisstijl bestaat uit een logo, kleuren, typografie en beeldgebruik, vertaald naar uitingen zoals visitekaartjes, briefpapier, presentaties en je website. In een brand guide leg ik alles helder vast.
+
+**Hoe verloopt het ontwerpen van een huisstijl?**
+Ik volg een vaste werkwijze: we bepalen je doelen, analyseren de markt, doen inspiratie op en werken daarna de ontwerpen uit. Jouw feedback verwerk ik tussendoor, tot de huisstijl helemaal klopt.
+
+**Krijg ik bestanden die ik zelf kan gebruiken?**
+Ja. Je ontvangt een logopakket met bestanden voor online, social media en print, zodat je je logo overal goed kunt gebruiken.
+
+**Kan ik ook een website laten maken in mijn nieuwe huisstijl?**
+Ja. Ik ontwerp de website in Figma in je nieuwe huisstijl en bouw hem daarna met Claude, zodat alles mooi op elkaar aansluit.
+
+### AI-prototyping (https://demerkenstudio.nl/ai-prototyping/)
+**Wat is AI-prototyping?**
+Met AI-prototyping maak ik van een idee of Figma-ontwerp een werkend prototype in echte code. Dat prototype voelt als een echt product, zodat je het kunt testen met echte klanten.
+
+**Hoe snel heb ik een getest prototype?**
+In een paar weken ga je van een vaag idee naar een getest prototype. Daarmee neem je sneller en beter onderbouwd beslissingen.
+
+**Vervangt een AI-prototype het werk van developers?**
+Nee. Een AI-prototype is bedoeld om ideeën te testen en keuzes te maken. Het eindproduct wordt daarna gebouwd door je development team, op basis van wat werkt.
+
+**Voor welke organisaties is AI-prototyping geschikt?**
+Voor teams die nieuwe functies of producten willen valideren voordat ze investeren in development, bijvoorbeeld in energie, finance of verzekeringen. De Essent-app is een voorbeeld.
+
+### Product design (https://demerkenstudio.nl/product-design/)
+**Kan ik je inhuren als freelance product designer?**
+Ja. Je kunt me inhuren als product designer, UX designer of UX lead, voor een project of voor langere tijd in je team.
+
+**In welke sectoren heb je ervaring?**
+Ik heb 15 jaar ervaring in onder meer energie, finance, verzekeringen, zorg, e-commerce, retail en overheid, voor organisaties als Essent, Achmea, Interpolis, Eneco en SNS.
+
+**Werk je ook binnen een bestaand design system?**
+Ja. Ik werk vaak binnen bestaande design systems en help ze verder te ontwikkelen, zodat componenten herbruikbaar zijn voor meerdere merken en kanalen.
+
+**Wat lever je op?**
+Afhankelijk van de vraag: onderzoek, customer journeys, wireframes, ontwerpen, klikbare of AI-prototypes, testresultaten en een goede overdracht naar development.

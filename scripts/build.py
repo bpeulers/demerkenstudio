@@ -110,7 +110,7 @@ def main():
 
     llms = f"""# De Merkenstudio — Bram Peulers, freelance product designer (UX & UI)
 
-> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. Ruim tien jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
+> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. 15 jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
 - [Product design (UX & UI)]({SITE}/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
@@ -120,6 +120,9 @@ def main():
 
 ## Projecten
 """ + '\n'.join(f"- [{c['client']} — {c['title']}]({SITE}{path_of('nl', 'case-' + c['slug'])}): {c['role']}, {c['period']}." for c in cd['nl']) + '\n\n## Blog\n' + '\n'.join(f"- [{a['title']}]({SITE}{path_of('nl', 'art-' + a['slug'])}): {a['summary']}" for a in cd['arts']['nl']) + """
+
+## Meer informatie
+- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://demerkenstudio.nl/llms-full.txt)
 
 ## Contact
 - E-mail: info@demerkenstudio.nl
@@ -137,6 +140,11 @@ def main():
             elif b[0] == 'c': full.extend(f"### {x[1]}\n{txt(x[2])}\n" for x in b[1])
     for a in cd['arts']['nl']:
         full.append(f"\n## Blog: {a['title']}\n\nURL: {SITE}{path_of('nl', 'art-' + a['slug'])}\n\n{txt(a['body'])}\n")
+    faq = json.loads(re.search(r'const FAQ=(\{.*?\});\n', open(os.path.join(ROOT, 'js/main.js'), encoding='utf-8').read()).group(1))
+    names = {'websites': 'Websites', 'huisstijl': 'Huisstijl', 'ai': 'AI-prototyping', 'product': 'Product design'}
+    full.append('\n## Veelgestelde vragen\n')
+    for k, qs in faq.items():
+        full.append(f"### {names.get(k, k)} ({SITE}{path_of('nl', k)})\n" + '\n'.join(f"**{q}**\n{a}\n" for q, a in qs))
     write('llms-full.txt', '\n'.join(full))
     print(f"Gebouwd: {len(res)} pagina's, sitemap ({len(urls)} URL's), robots.txt, llms.txt, llms-full.txt, 404.html")
 

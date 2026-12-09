@@ -1,6 +1,6 @@
 # De Merkenstudio — Bram Peulers, freelance product designer (UX & UI)
 
-> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. Ruim tien jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
+> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. 15 jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
 - [Product design (UX & UI)](https://demerkenstudio.nl/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
@@ -40,6 +40,9 @@
 - [Een slimme navigatie voor meer conversie op je website](https://demerkenstudio.nl/blog/navigatie/): Een duidelijke navigatiestructuur helpt bezoekers vinden wat ze zoeken — en verhoogt de conversie.
 - [Hoe breng je een customer journey in kaart?](https://demerkenstudio.nl/blog/customer-journey/): Een tutorial om de reis van je klant vóór, tijdens en na de aankoop zichtbaar te maken.
 - [Hoe ontwikkel je een persona?](https://demerkenstudio.nl/blog/persona/): Zo zet je de klant écht centraal in je project, met een persona als vertrekpunt.
+
+## Meer informatie
+- [Volledige tekst van alle projecten, blogs en veelgestelde vragen](https://demerkenstudio.nl/llms-full.txt)
 
 ## Contact
 - E-mail: info@demerkenstudio.nl
