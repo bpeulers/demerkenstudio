@@ -655,3 +655,8 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .vsec{padding-top:clamp(28px,4vw,56px)!important;padding-bottom:clamp(28px,4vw,56px)!important}
 .vsec video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:clamp(16px,2vw,28px);background:#000}
 .vcap{margin:12px 0 0;font-size:13px;color:var(--mute);font-style:italic}
+/* mobiel menu: kleinere items (8 stuks) */
+.mmenu a{font-size:clamp(28px,4.6vw,38px);line-height:1.2}
+.mmenu{gap:4px;padding-top:96px}
+.mmenu a:nth-child(7) span{transition-delay:.3s}.mmenu a:nth-child(8) span{transition-delay:.35s}
+@media (max-width:480px){.mmenu a{font-size:28px}}
