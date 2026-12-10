@@ -32,6 +32,8 @@ const PF=[...CD.map(c=>[c.thumb,c.client,c.title,c.cat,'case:'+c.slug]),
 const CAT={all:'Alle',apps:'Apps',web:'Websites',portal:'Portalen & dashboards',ds:'Design systems',brand:'Huisstijl'};
 
 /* drie diensten van De Merkenstudio */
+const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Bekijk hoe ik ondernemers help'],
+ ['Voor productteams','Je zoekt een senior product designer (UX & UI) of UX lead in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Bekijk wat ik voor teams doe']];
 const SVC=[['Product design (UX & UI)','Apps, websites en mijn omgevingen die aansluiten bij wat gebruikers echt nodig hebben. Van onderzoek en klantreizen tot prototypes, testen en een schaalbaar design system.','product'],
  ['Huisstijl','Een herkenbaar logo en een huisstijl die past bij de identiteit van je merk. Van visitekaartje en brochure tot een complete brand guide.','huisstijl'],
  ['Websites','Snelle, strakke en toegankelijke websites die goed vindbaar zijn in Google. Ontworpen in Figma, gebouwd met Claude.','websites'],
@@ -61,11 +63,10 @@ home:()=>`
 <section class="hero">
   <h1 class="h1 split-in">${L(['Hi, ik ben Bram.','Ik ontwerp digitale','producten en <span class="grad">merken</span>.'])}</h1>
   <div class="facts">
-    <p class="avail rv"><i aria-hidden="true"></i>Freelance product designer</p>
-    <div class="rv d1"><span class="label">Diensten</span>Product design (UX & UI), huisstijl en websites</div>
-    <div class="rv d2"><span class="label">Aanpak</span>Onderzoek, ontwerp en testen met echte gebruikers</div>
-    <div class="rv d3"><span class="label">Sectoren</span>Finance, energie, verzekeringen, zorg, e-commerce, retail & overheid</div>
-    <div class="rv d4"><span class="label">Ervaring</span>10+ jaar als freelance product designer</div>
+    <p class="avail rv"><i aria-hidden="true"></i>Designer en creatief strateeg</p>
+    <div class="rv d1"><span class="label">Voor ondernemers</span>Meedenken, merk, website en marketing: van idee tot in de markt</div>
+    <div class="rv d2"><span class="label">Voor productteams</span>Senior product designer (UX & UI), UX lead en AI-prototyping</div>
+        <div class="rv d4"><span class="label">Werkwijze</span>Ik denk mee, maak het en ontwikkel het door, met AI als creatieve assistent</div>
     <a class="go rv d4" href="#portfolio" data-c="link"><i>↘</i>Bekijk mijn portfolio</a>
   </div>
   <div class="pic rv d2">${media('2612-bram-portret-home-bw5','r45 pf',true,'Portret van Bram Peulers, De Merkenstudio').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
@@ -78,14 +79,14 @@ home:()=>`
   ${caseRow(HOMECASES.map(c=>c.slug))}
 </section>
 <section class="sec">
-  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Wat ik doe'])}</h2>
-  <div class="svc s4">${SVC.map((s,i)=>`<a class="rv d${i%3+1}" href="#${s[2]}" data-c="link"><span class="label">0${i+1}</span><h3 class="h3">${s[0]}</h3><p>${s[1]}</p><span class="bmore">Meer over ${s[0].replace(/ \(.*\)/,'').toLowerCase()} <em>→</em></span></a>`).join('')}</div>
-  <div class="cta rv"><p class="h3" style="margin:0">Een idee voor een nieuw product, merk of website? <span class="grad">Laten we praten.</span></p><a class="btn" href="#contact" data-c="link">Neem contact op</a></div>
+  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kan ik je mee helpen?'])}</h2>
+  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link"><span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="bmore">${d[3]} <em>→</em></span></a>`).join('')}</div>
+  <div class="cta rv"><p class="h3" style="margin:0">Ik werk met AI als mijn <span class="grad">creatieve assistent</span>. Zo zie je sneller resultaat en meer opties.</p><a class="btn ghost" href="#werkwijze" data-c="link">Zo werk ik</a></div>
 </section>
 <section class="sec"><div class="split hab">
   <div class="rv">${media('2611-bram-peulers-brug','r43 pf',true,'Bram Peulers, het gezicht achter De Merkenstudio')}</div>
   <div class="prose rv d1"><span class="label">Over mij</span><h2 class="h2" style="margin:14px 0 24px">${L(['Het gezicht achter','De <span class="grad">Merkenstudio</span>.'])}</h2>
-  <p>Dat ben ik, Bram Peulers. Ik heb 15 jaar ervaring als freelance product designer (UX & UI). In die tijd heb ik veel klanten geholpen bij het maken van allerlei digitale producten, zoals apps, websites en mijn omgevingen.</p>
+  <p>Dat ben ik, Bram Peulers. Ik heb 15 jaar ervaring als designer. Ik help ondernemers hun ideeën in de markt te zetten, van merk tot website, en werk als senior product designer (UX & UI) voor productteams bij organisaties als Essent en Achmea.</p>
   <a class="go" href="#about" data-c="link"><i>↘</i>Meer over mij</a></div>
 </div></section>
 <section class="sec">
@@ -215,6 +216,59 @@ ${sphw(['Van idee naar een','<span class="grad">werkend</span> prototype.'],'Met
 <section class="wrap relart"><div class="head"><h2 class="h2">${L(['Meer over <span class="grad">AI-prototyping</span>'])}</h2><a class="ulink rv" href="#artikelen">Alle blogs →</a></div>
 <div class="relgrid">${['prototype-figma-ai','prompts-figma-prototype','wanneer-geen-ai-prototype'].map(sl=>ARTS.find(x=>x.slug===sl)).filter(Boolean).map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${faq('ai')}${closer()}`,
 
+ondernemers:()=>`
+${sphw(['Van idee tot','<span class="grad">in de markt</span>.'],'Je wilt een nieuw product, een nieuwe dienst of je bedrijf in de markt zetten, en je zoekt iemand die meedenkt én het maakt. Ik help je bepalen wat je nodig hebt, maak het, en ontwikkel het daarna samen met je door.','1512-fonts-1','Ontwerp van een merk op een groot scherm')}
+<section class="sec">
+ <h2 class="h2" style="margin-bottom:clamp(32px,4vw,56px)">${L(['Herken je <span class="grad">dit</span>?'])}</h2>
+ <div class="svc">${[['Je lanceert iets nieuws','Een product, dienst of nieuw bedrijf moet straks de markt op. Je hebt het idee, maar nog geen naam, merk, website of verhaal dat het goed laat zien.'],['Je bent gegroeid, je uitstraling niet','Je bedrijf is volwassen geworden, maar je logo, website en materialen passen daar niet meer bij. Klanten zien niet wat je echt waard bent.'],['Je weet niet precies wat je nodig hebt','Een nieuwe website? Een campagne? Eerst je verhaal scherp? Dat is heel normaal. Juist daar begin ik: samen uitzoeken wat écht helpt.']].map((x,i)=>`<div class="rv d${i+1}"><span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+</section>
+<section class="sec">
+ <div class="split"><div><h2 class="h2">${L(['Waar ik je mee','<span class="grad">help</span>.'])}</h2></div>
+ <div class="prose rv d1"><p>Geen vaste pakketten, maar wat jouw plan nodig heeft. Ik ben je vaste aanspreekpunt: ik denk mee als strateeg en maak het als designer. Bijvoorbeeld:</p></div></div>
+ <div class="svc helps">${[['Positionering en verhaal','Voor wie ben je er, wat maakt je anders en hoe vertel je dat? De basis onder alles wat volgt.'],['Merk en huisstijl','Een naam, logo en huisstijl die passen bij wie je bent, vastgelegd in een heldere brand guide.'],['Website','Een snelle, toegankelijke website die goed vindbaar is in Google en AI-tools. Ontworpen in Figma, gebouwd met Claude.'],['Marketingmiddelen','Presentaties, flyers, social media, advertenties en drukwerk in één herkenbare lijn.'],['Lancering en campagne','Het plan en de middelen om je nieuwe product of dienst onder de aandacht te brengen.'],['Digitale producten','Een app, klantportaal of tool nodig? Daar ben ik als senior product designer (UX & UI) thuis in.']].map((x,i)=>`<div class="rv d${i%3+1}"><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+</section>
+${gal('2011-mdtsport',['2011-mdt','1607-brandguid-melrose-2'],'Merk- en websitewerk van De Merkenstudio','r11')}
+<section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['Zo werken we <span class="grad">samen</span>'])}</h2><p class="mute rv" style="margin:0 0 40px">Een vaste prijs of op uurbasis: we kiezen samen wat het beste past.</p>
+ <ol class="steps">${['Kennismaken — een vrijblijvend gesprek over je plannen. Wat wil je bereiken, en waar sta je nu?','Startsessie — samen zoeken we uit wat je echt nodig hebt. Je krijgt een helder plan met prioriteiten en planning.','Maken — ik ontwerp en maak wat nodig is, met tussentijdse momenten om samen te kijken en bij te sturen.','Doorontwikkelen — na de lancering blijf ik beschikbaar om te verbeteren, aan te vullen en mee te denken.'].map(x=>`<li class="rv">${x}</li>`).join('')}</ol></section>
+<section class="sec"><div class="split hab">
+ <div class="rv">${media('2611-bram-peulers-brug','r43 pf',true,'Bram Peulers, De Merkenstudio')}</div>
+ <div class="prose rv d1"><span class="label">Werkwijze</span><h2 class="h2" style="margin:14px 0 24px">${L(['AI als mijn','<span class="grad">creatieve assistent</span>.'])}</h2>
+ <p>Ik gebruik AI bij bijna alles wat ik maak: om snel richtingen en varianten te verkennen, eerste teksten te schrijven en ontwerpen om te zetten naar een werkende website of prototype. Het denkwerk, de smaak en de keuzes blijven van mij, en van jou.</p>
+ <p>Voor jou betekent dat: sneller iets zien, meer opties om uit te kiezen en meer tijd voor wat echt telt.</p>
+ <a class="go" href="#werkwijze" data-c="link"><i>↘</i>Lees hoe ik werk</a></div>
+</div></section>
+<section class="sec">
+ <h2 class="h2" style="margin-bottom:clamp(32px,4vw,56px)">${L(['Wat ondernemers <span class="grad">zeggen</span>'])}</h2>
+ <div class="svc svc2 quotes">${QUOTES.filter(q=>q[1]!=='Ockto').map((q,i)=>`<figure class="rv d${i+1}"><blockquote class="serif">“${q[0]}”</blockquote><figcaption><b>${q[1]}</b><span>${q[2]}</span></figcaption></figure>`).join('')}</div>
+</section>
+${faq('ondernemers')}${closer()}`,
+
+werkwijze:()=>`
+<section class="ph aboutph"><h1 class="h1">${L(['Ik + AI:','mijn <span class="grad">creatieve assistent</span>.'])}</h1>
+ <div class="prose aprose rv"><p>Ik gebruik AI elke dag, bij bijna alles wat ik maak. Niet om het denkwerk uit te besteden, maar als creatieve assistent die me helpt sneller te verkennen, te maken en te testen.</p>
+ <p>Het resultaat: je ziet eerder iets concreets, je kiest uit meer opties en we besteden onze tijd aan wat echt verschil maakt.</p>
+ <a class="go" href="#contact" data-c="link"><i>↘</i>Neem contact op</a></div>
+ <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
+<section class="sec">
+ <div class="svc">${[['Wat AI doet','Snel richtingen en varianten verkennen, eerste teksten en beelden maken, onderzoek samenvatten en ontwerpen omzetten naar een werkende website of prototype.'],['Wat ik doe','Het gesprek met jou, de strategie, de smaak en de keuzes. Ik bepaal wat goed is, stuur bij en ben verantwoordelijk voor het eindresultaat.'],['Wat jij eraan hebt','Sneller iets zien en voelen, meer opties om uit te kiezen, eerder feedback van klanten en meer tijd voor wat echt telt.']].map((x,i)=>`<div class="rv d${i+1}"><span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+</section>
+<section class="sec"><div class="split">
+ <div><h2 class="h2">${L(['Zo ziet dat er','in de <span class="grad">praktijk</span> uit.'])}</h2></div>
+ <div class="prose rv d1">
+ <h3 class="h3">Merk en huisstijl</h3><p>In plaats van twee of drie richtingen verken ik er in korte tijd veel meer. Samen kiezen we de sterkste, die ik daarna met de hand verfijn tot een merk dat echt van jou is.</p>
+ <h3 class="h3" style="margin-top:28px">Teksten en verhaal</h3><p>AI helpt me snel eerste versies te maken van je verhaal, webteksten en campagnes. Ik scherp ze aan tot ze klinken zoals jij.</p>
+ <h3 class="h3" style="margin-top:28px">Websites</h3><p>Ik ontwerp je website in Figma en bouw hem daarna met Claude. Zonder WordPress, dus snel, veilig en zonder plug-ins die verouderen.</p>
+ <h3 class="h3" style="margin-top:28px">Prototypes</h3><p>Voor apps en digitale producten zet ik ontwerpen om naar werkende prototypes in echte code, die we testen met echte gebruikers. <a class="ulink" href="#ai">Meer over AI-prototyping</a></p>
+ </div></div></section>
+<section class="wide vsec rv"><video src="/media/2611-essent-prototype-mockup.mp4" autoplay muted loop playsinline preload="metadata"></video><p class="vcap">Werkend prototype voor de app van Essent, gemaakt met AI (concept)</p></section>
+<section class="sec"><div class="split">
+ <div><h2 class="h2">${L(['Wat AI <span class="grad">niet</span> doet.'])}</h2></div>
+ <div class="prose rv d1"><p>AI neemt geen beslissingen voor je merk en levert geen standaardwerk af. Alles wat ik oplever heb ik zelf beoordeeld, aangepast en afgemaakt.</p>
+ <p>Met vertrouwelijke informatie ga ik zorgvuldig om. We spreken vooraf af welke gegevens ik wel en niet in AI-tools gebruik.</p></div>
+</div></section>
+<section class="wrap relart"><div class="head"><h2 class="h2">${L(['Meer over werken met <span class="grad">AI</span>'])}</h2><a class="ulink rv" href="#artikelen">Alle blogs →</a></div>
+<div class="relgrid">${['prototype-figma-ai','prompts-figma-prototype','wanneer-geen-ai-prototype'].map(sl=>ARTS.find(x=>x.slug===sl)).filter(Boolean).map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${closer()}`,
+
 voorwaarden:()=>`
 <section class="ph aph"><span class="label rv">Versie ${(window.VOORWAARDEN||{}).versie||''}</span><h1 class="h1 ah1" style="margin-top:14px">${L(['Algemene','<span class="grad">voorwaarden</span>'])}</h1></section>
 <section class="ctext w1 atext avw"><div class="prose cx rv">${(window.VOORWAARDEN||{}).body||''}</div></section>${closer()}`,
@@ -258,7 +312,7 @@ contact:()=>`
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Naam</span><input name="n" id="f-n" required placeholder="Je naam" autocomplete="name"></label>
   <label><span class="label">E-mail</span><input name="e" id="f-e" type="email" required placeholder="jij@bedrijf.nl" autocomplete="email"></label>
-  <label class="full"><span class="label">Onderwerp</span><select id="f-s"><option>Product design (UX & UI)</option><option>Huisstijl of logo</option><option>Nieuwe website</option><option>AI-prototyping</option><option>Onderhoud of training</option><option>Iets anders</option></select></label>
+  <label class="full"><span class="label">Onderwerp</span><select id="f-s"><option>Een nieuw product of merk in de markt zetten</option><option>Website of marketingmiddelen</option><option>Senior product designer (UX & UI) inhuren</option><option>AI-prototyping</option><option>Iets anders</option></select></label>
   <label class="full"><span class="label">Vraag of opmerking</span><textarea id="f-m" required placeholder="Vertel kort over je project, de planning of je vraag."></textarea></label>
   <div class="full"><button class="btn" type="submit" data-c="link">Verstuur bericht</button></div>
   <p class="note" id="note" role="status"></p>
@@ -295,23 +349,25 @@ let CD,CASES,HOMECASES,HERO,PF,CAT,SVC,QUOTES,ARTS,V,LANG=null;
 
 /* ---------- taal, routes en metadata (alleen Nederlands) ---------- */
 const STR={
- nl:{nav_portfolio:'Projecten',nav_art:'Blog',nav_about:'Over mij',sub:'Freelance product designer (UX & UI)',mtag:'Product design · Huisstijl · Websites',close:'Sluiten ✕',
+ nl:{nav_portfolio:'Projecten',nav_art:'Blog',nav_about:'Over mij',sub:'Designer en creatief strateeg',mtag:'Meedenken · Maken · Doorontwikkelen',close:'Sluiten ✕',
   view:'Bekijk',zoom:'Vergroot',lbCase:'Dit project is uitgewerkt als volledige case, met uitdaging, aanpak en resultaat.',lbArch:n=>'Een ontwerp voor '+n+' uit mijn archief.',lbRead:'Lees de case',
   fErr:'Vul je naam, een geldig e-mailadres en je vraag in.',fBusy:'Bezig met versturen…',fOk:n=>'Bedankt, '+n+'! Je bericht is verstuurd. Ik neem zo snel mogelijk contact met je op.',fFail:'Versturen lukte niet. Mail je bericht direct naar <a class="ulink" href="mailto:'+MAIL+'">'+MAIL+'</a>.',fSubj:'Nieuw bericht via demerkenstudio.nl',
-  menu:'Menu openen',titles:{home:'Freelance product designer (UX & UI)',ai:'AI-prototyping',voorwaarden:'Algemene voorwaarden',portfolio:'Projecten',product:'Product design (UX & UI)',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Contact'}}
+  menu:'Menu openen',titles:{home:'Designer en creatief strateeg',ondernemers:'Voor ondernemers',werkwijze:'Werkwijze',ai:'AI-prototyping',voorwaarden:'Algemene voorwaarden',portfolio:'Projecten',product:'Voor productteams',huisstijl:'Huisstijl',websites:'Websites',artikelen:'Blog',about:'Over mij',contact:'Contact'}}
 };
 STR.en=STR.nl;
 let S=STR.nl;
 const SITE='https://www.demerkenstudio.nl';
-const SEG={nl:{home:'',portfolio:'projecten',product:'product-design',huisstijl:'huisstijl',websites:'websites',ai:'ai-prototyping',artikelen:'blog',about:'over-mij',contact:'contact',voorwaarden:'algemene-voorwaarden'}};
+const SEG={nl:{home:'',portfolio:'projecten',ondernemers:'voor-ondernemers',werkwijze:'werkwijze',product:'product-design',ai:'ai-prototyping',artikelen:'blog',about:'over-mij',contact:'contact',voorwaarden:'algemene-voorwaarden'}};
 SEG.en=SEG.nl;
 const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'projecten/'+h.slice(5):h.startsWith('art-')?'blog/'+h.slice(4):(SEG.nl[h]??''); return '/'+(p?p+'/':''); };
 const hl=r=>pathOf(LANG,r);
 const fixLinks=root=>{ root.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href'); if(h.length>1) a.setAttribute('href',hl(h.slice(1)))}); };
-const FAQ={"websites": [["Wat kost een website laten maken?", "Dat hangt af van het aantal pagina’s en je wensen. Ik werk met drie pakketten: een basis website (1–3 pagina’s), een standaard website (4–7 pagina’s) en een uitgebreide website (8+ pagina’s). Neem contact op voor een offerte op maat."], ["Met welke tools maak je de website?", "Ik ontwerp je website eerst in Figma, zodat je precies ziet hoe hij eruit komt te zien. Daarna bouw ik hem met Claude. Ik werk niet met WordPress of plug-ins, waardoor je website snel, veilig en onderhoudsarm is."], ["Moet ik zelf een domeinnaam en hosting regelen?", "Ja, je schaft zelf een domeinnaam en een hostingpakket aan. Die staan op jouw naam, zodat je altijd eigenaar blijft van je website. Ik help je graag bij het kiezen en aanschaffen, en zet alles voor je klaar."], ["Kan ik mijn website later nog laten aanpassen?", "Zeker. Nieuwe teksten, andere foto’s of een extra pagina regel ik snel voor je. Je hoeft zelf geen systeem te leren of technische updates bij te houden."], ["Is mijn website goed vindbaar in Google en AI-tools?", "Ja. Ik bouw snelle websites met nette code, goede paginatitels en beschrijvingen, een sitemap en gestructureerde gegevens. Daardoor begrijpen Google én AI-zoekmachines zoals ChatGPT en Perplexity waar je website over gaat."], ["Waar zit De Merkenstudio?", "In Hoogland, bij Amersfoort. Ik werk voor ondernemers in de regio Amersfoort en Utrecht en in de rest van Nederland, online of op locatie."]], "huisstijl": [["Wat zit er in een huisstijl?", "Een complete huisstijl bestaat uit een logo, kleuren, typografie en beeldgebruik, vertaald naar uitingen zoals visitekaartjes, briefpapier, presentaties en je website. In een brand guide leg ik alles helder vast."], ["Hoe verloopt het ontwerpen van een huisstijl?", "Ik volg een vaste werkwijze: we bepalen je doelen, analyseren de markt, doen inspiratie op en werken daarna de ontwerpen uit. Jouw feedback verwerk ik tussendoor, tot de huisstijl helemaal klopt."], ["Krijg ik bestanden die ik zelf kan gebruiken?", "Ja. Je ontvangt een logopakket met bestanden voor online, social media en print, zodat je je logo overal goed kunt gebruiken."], ["Kan ik ook een website laten maken in mijn nieuwe huisstijl?", "Ja. Ik ontwerp de website in Figma in je nieuwe huisstijl en bouw hem daarna met Claude, zodat alles mooi op elkaar aansluit."]], "ai": [["Wat is AI-prototyping?", "Met AI-prototyping maak ik van een idee of Figma-ontwerp een werkend prototype in echte code. Dat prototype voelt als een echt product, zodat je het kunt testen met echte klanten."], ["Hoe snel heb ik een getest prototype?", "In een paar weken ga je van een vaag idee naar een getest prototype. Daarmee neem je sneller en beter onderbouwd beslissingen."], ["Vervangt een AI-prototype het werk van developers?", "Nee. Een AI-prototype is bedoeld om ideeën te testen en keuzes te maken. Het eindproduct wordt daarna gebouwd door je development team, op basis van wat werkt."], ["Voor welke organisaties is AI-prototyping geschikt?", "Voor teams die nieuwe functies of producten willen valideren voordat ze investeren in development, bijvoorbeeld in energie, finance of verzekeringen. De Essent-app is een voorbeeld."]], "product": [["Kan ik je inhuren als freelance product designer?", "Ja. Je kunt me inhuren als product designer, UX designer of UX lead, voor een project of voor langere tijd in je team."], ["In welke sectoren heb je ervaring?", "Ik heb 15 jaar ervaring in onder meer energie, finance, verzekeringen, zorg, e-commerce, retail en overheid, voor organisaties als Essent, Achmea, Interpolis, Eneco en SNS."], ["Werk je ook binnen een bestaand design system?", "Ja. Ik werk vaak binnen bestaande design systems en help ze verder te ontwikkelen, zodat componenten herbruikbaar zijn voor meerdere merken en kanalen."], ["Wat lever je op?", "Afhankelijk van de vraag: onderzoek, customer journeys, wireframes, ontwerpen, klikbare of AI-prototypes, testresultaten en een goede overdracht naar development."]]};
+const FAQ={"ai": [["Wat is AI-prototyping?", "Met AI-prototyping maak ik van een idee of Figma-ontwerp een werkend prototype in echte code. Dat prototype voelt als een echt product, zodat je het kunt testen met echte klanten."], ["Hoe snel heb ik een getest prototype?", "In een paar weken ga je van een vaag idee naar een getest prototype. Daarmee neem je sneller en beter onderbouwd beslissingen."], ["Vervangt een AI-prototype het werk van developers?", "Nee. Een AI-prototype is bedoeld om ideeën te testen en keuzes te maken. Het eindproduct wordt daarna gebouwd door je development team, op basis van wat werkt."], ["Voor welke organisaties is AI-prototyping geschikt?", "Voor teams die nieuwe functies of producten willen valideren voordat ze investeren in development, bijvoorbeeld in energie, finance of verzekeringen. De Essent-app is een voorbeeld."]], "product": [["Kan ik je inhuren als freelance product designer?", "Ja. Je kunt me inhuren als product designer, UX designer of UX lead, voor een project of voor langere tijd in je team."], ["In welke sectoren heb je ervaring?", "Ik heb 15 jaar ervaring in onder meer energie, finance, verzekeringen, zorg, e-commerce, retail en overheid, voor organisaties als Essent, Achmea, Interpolis, Eneco en SNS."], ["Werk je ook binnen een bestaand design system?", "Ja. Ik werk vaak binnen bestaande design systems en help ze verder te ontwikkelen, zodat componenten herbruikbaar zijn voor meerdere merken en kanalen."], ["Wat lever je op?", "Afhankelijk van de vraag: onderzoek, customer journeys, wireframes, ontwerpen, klikbare of AI-prototypes, testresultaten en een goede overdracht naar development."]], "ondernemers": [["Wat als ik nog niet precies weet wat ik nodig heb?", "Dat is heel normaal, en precies waar ik begin. In een kennismaking en een startsessie zoeken we samen uit wat je wilt bereiken en wat daarvoor nodig is. Je krijgt een helder plan met prioriteiten, zodat je weet waar je aan begint."], ["Werk je met een vaste prijs of per uur?", "Allebei is mogelijk. Na de startsessie spreken we per onderdeel een vaste prijs af, of werken we op uurbasis. Voor doorontwikkeling na de lancering werk ik meestal op uurbasis. Prijzen bespreek ik graag persoonlijk, afgestemd op jouw plannen."], ["Doe je alles zelf?", "Ik ben je vaste aanspreekpunt en doe de strategie, het ontwerp en de uitvoering van merk, huisstijl, website en marketingmiddelen zelf. Zo hoef je niet met verschillende partijen af te stemmen."], ["Hoe gebruik je AI?", "Als creatieve assistent: om sneller richtingen te verkennen, teksten op te zetten en ontwerpen om te zetten naar een werkende website of prototype. Het denkwerk, de smaak en de keuzes blijven van mij en van jou."], ["Voor wat voor bedrijven werk je?", "Voor ondernemers en mkb-bedrijven die iets nieuws in de markt willen zetten of hun uitstraling willen vernieuwen, van startende ondernemers tot gevestigde bedrijven. Daarnaast werk ik als senior product designer voor productteams bij grotere organisaties."]]};
 const faq=k=>FAQ[k]?`<section class="sec faq"><h2 class="h2" style="margin-bottom:clamp(28px,3vw,44px)">${L(['Veelgestelde <span class="grad">vragen</span>.'])}</h2><div class="faql">${FAQ[k].map(([q,a])=>`<details class="rv"><summary><span>${q}</span><i></i></summary><p>${a}</p></details>`).join('')}</div></section>`:'';
 const META={nl:{
-  home:'De Merkenstudio van Bram Peulers: freelance product designer (UX & UI) uit Amersfoort. Apps, websites, huisstijlen, design systems en AI-prototypes.',
+  home:'De Merkenstudio van Bram Peulers: designer en creatief strateeg uit Amersfoort. Voor ondernemers die iets nieuws in de markt zetten, en voor productteams die een senior UX designer zoeken.',
+  ondernemers:'Een nieuw product, dienst of bedrijf in de markt zetten? De Merkenstudio denkt mee en maakt het: positionering, merk, huisstijl, website en marketingmiddelen.',
+  werkwijze:'Zo werkt De Merkenstudio: met AI als creatieve assistent. Sneller resultaat en meer opties, met het denkwerk en de keuzes bij een mens.',
   portfolio:'Projecten van De Merkenstudio voor Essent, Achmea, Interpolis, Eneco, SNS, ASN Bank en meer: apps, websites, portalen, design systems en huisstijlen.',
   product:'Freelance product designer (UX & UI) inhuren? Van onderzoek en klantreizen tot prototypes, testen en design systems. 15 jaar ervaring.',
   huisstijl:'Huisstijl of logo laten ontwerpen in Amersfoort? De Merkenstudio ontwerpt herkenbare huisstijlen, drukwerk en brand guides. Bekijk de pakketten.',
@@ -322,13 +378,13 @@ const META={nl:{
   about:'Bram Peulers is het gezicht achter De Merkenstudio: freelance product designer (UX & UI) uit Amersfoort met 15 jaar ervaring.',
   contact:'Neem contact op met De Merkenstudio (Bram Peulers, Hoogland bij Amersfoort) over product design, een huisstijl, een nieuwe website of AI-prototyping.'}};
 META.en=META.nl;
-const FULL={nl:{home:'De Merkenstudio — Product design, huisstijl & websites | Amersfoort',portfolio:'Projecten — De Merkenstudio',product:'Freelance product designer (UX & UI) inhuren — De Merkenstudio',huisstijl:'Huisstijl of logo laten ontwerpen in Amersfoort — De Merkenstudio',websites:'Website laten maken in Amersfoort — De Merkenstudio',ai:'AI-prototyping — van idee naar werkend prototype | De Merkenstudio',voorwaarden:'Algemene voorwaarden — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Contact — De Merkenstudio'}};
+const FULL={nl:{home:'De Merkenstudio — Designer en creatief strateeg | Amersfoort',ondernemers:'Voor ondernemers: van idee tot in de markt — De Merkenstudio',werkwijze:'Werkwijze: ik + AI als creatieve assistent — De Merkenstudio',portfolio:'Projecten — De Merkenstudio',product:'Freelance product designer (UX & UI) inhuren — De Merkenstudio',huisstijl:'Huisstijl of logo laten ontwerpen in Amersfoort — De Merkenstudio',websites:'Website laten maken in Amersfoort — De Merkenstudio',ai:'AI-prototyping — van idee naar werkend prototype | De Merkenstudio',voorwaarden:'Algemene voorwaarden — De Merkenstudio',artikelen:'Blog — De Merkenstudio',about:'Over mij — Bram Peulers, De Merkenstudio',contact:'Contact — De Merkenstudio'}};
 FULL.en=FULL.nl;
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };
 const setTag=(sel,make)=>{ let el=document.head.querySelector(sel); if(!el){ el=make(); document.head.appendChild(el); } return el; };
 const meta=(attr,key,val)=>setTag(`meta[${attr}="${key}"]`,()=>{const m=document.createElement('meta');m.setAttribute(attr,key);return m}).setAttribute('content',val);
 const link=(rel,hreflang,href)=>setTag(`link[rel="${rel}"]`+(hreflang?`[hreflang="${hreflang}"]`:''),()=>{const m=document.createElement('link');m.rel=rel;if(hreflang)m.hreflang=hreflang;return m}).href=href;
-const SVCLD={product:'Product design (UX & UI)',huisstijl:'Huisstijl en logo ontwerpen',websites:'Website laten maken',ai:'AI-prototyping'};
+const SVCLD={ondernemers:'Creatieve strategie, merk, website en marketing voor ondernemers',product:'Product design (UX & UI)',huisstijl:'Huisstijl en logo ontwerpen',websites:'Website laten maken',ai:'AI-prototyping'};
 function setHead(r,h){
   const url=SITE+pathOf(LANG,h), img=SITE+'/og-image-2612b.jpg';
   document.title=r.full; meta('name','description',r.desc);

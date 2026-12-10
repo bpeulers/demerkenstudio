@@ -897,38 +897,6 @@ Heb je hulp nodig bij het maken van een persona? Neem gerust contact op.
 
 ## Veelgestelde vragen
 
-### Websites (https://www.demerkenstudio.nl/websites/)
-**Wat kost een website laten maken?**
-Dat hangt af van het aantal pagina’s en je wensen. Ik werk met drie pakketten: een basis website (1–3 pagina’s), een standaard website (4–7 pagina’s) en een uitgebreide website (8+ pagina’s). Neem contact op voor een offerte op maat.
-
-**Met welke tools maak je de website?**
-Ik ontwerp je website eerst in Figma, zodat je precies ziet hoe hij eruit komt te zien. Daarna bouw ik hem met Claude. Ik werk niet met WordPress of plug-ins, waardoor je website snel, veilig en onderhoudsarm is.
-
-**Moet ik zelf een domeinnaam en hosting regelen?**
-Ja, je schaft zelf een domeinnaam en een hostingpakket aan. Die staan op jouw naam, zodat je altijd eigenaar blijft van je website. Ik help je graag bij het kiezen en aanschaffen, en zet alles voor je klaar.
-
-**Kan ik mijn website later nog laten aanpassen?**
-Zeker. Nieuwe teksten, andere foto’s of een extra pagina regel ik snel voor je. Je hoeft zelf geen systeem te leren of technische updates bij te houden.
-
-**Is mijn website goed vindbaar in Google en AI-tools?**
-Ja. Ik bouw snelle websites met nette code, goede paginatitels en beschrijvingen, een sitemap en gestructureerde gegevens. Daardoor begrijpen Google én AI-zoekmachines zoals ChatGPT en Perplexity waar je website over gaat.
-
-**Waar zit De Merkenstudio?**
-In Hoogland, bij Amersfoort. Ik werk voor ondernemers in de regio Amersfoort en Utrecht en in de rest van Nederland, online of op locatie.
-
-### Huisstijl (https://www.demerkenstudio.nl/huisstijl/)
-**Wat zit er in een huisstijl?**
-Een complete huisstijl bestaat uit een logo, kleuren, typografie en beeldgebruik, vertaald naar uitingen zoals visitekaartjes, briefpapier, presentaties en je website. In een brand guide leg ik alles helder vast.
-
-**Hoe verloopt het ontwerpen van een huisstijl?**
-Ik volg een vaste werkwijze: we bepalen je doelen, analyseren de markt, doen inspiratie op en werken daarna de ontwerpen uit. Jouw feedback verwerk ik tussendoor, tot de huisstijl helemaal klopt.
-
-**Krijg ik bestanden die ik zelf kan gebruiken?**
-Ja. Je ontvangt een logopakket met bestanden voor online, social media en print, zodat je je logo overal goed kunt gebruiken.
-
-**Kan ik ook een website laten maken in mijn nieuwe huisstijl?**
-Ja. Ik ontwerp de website in Figma in je nieuwe huisstijl en bouw hem daarna met Claude, zodat alles mooi op elkaar aansluit.
-
 ### AI-prototyping (https://www.demerkenstudio.nl/ai-prototyping/)
 **Wat is AI-prototyping?**
 Met AI-prototyping maak ik van een idee of Figma-ontwerp een werkend prototype in echte code. Dat prototype voelt als een echt product, zodat je het kunt testen met echte klanten.
@@ -942,7 +910,7 @@ Nee. Een AI-prototype is bedoeld om ideeën te testen en keuzes te maken. Het ei
 **Voor welke organisaties is AI-prototyping geschikt?**
 Voor teams die nieuwe functies of producten willen valideren voordat ze investeren in development, bijvoorbeeld in energie, finance of verzekeringen. De Essent-app is een voorbeeld.
 
-### Product design (https://www.demerkenstudio.nl/product-design/)
+### Voor productteams (product design) (https://www.demerkenstudio.nl/product-design/)
 **Kan ik je inhuren als freelance product designer?**
 Ja. Je kunt me inhuren als product designer, UX designer of UX lead, voor een project of voor langere tijd in je team.
 
@@ -954,3 +922,19 @@ Ja. Ik werk vaak binnen bestaande design systems en help ze verder te ontwikkele
 
 **Wat lever je op?**
 Afhankelijk van de vraag: onderzoek, customer journeys, wireframes, ontwerpen, klikbare of AI-prototypes, testresultaten en een goede overdracht naar development.
+
+### Voor ondernemers (https://www.demerkenstudio.nl/voor-ondernemers/)
+**Wat als ik nog niet precies weet wat ik nodig heb?**
+Dat is heel normaal, en precies waar ik begin. In een kennismaking en een startsessie zoeken we samen uit wat je wilt bereiken en wat daarvoor nodig is. Je krijgt een helder plan met prioriteiten, zodat je weet waar je aan begint.
+
+**Werk je met een vaste prijs of per uur?**
+Allebei is mogelijk. Na de startsessie spreken we per onderdeel een vaste prijs af, of werken we op uurbasis. Voor doorontwikkeling na de lancering werk ik meestal op uurbasis. Prijzen bespreek ik graag persoonlijk, afgestemd op jouw plannen.
+
+**Doe je alles zelf?**
+Ik ben je vaste aanspreekpunt en doe de strategie, het ontwerp en de uitvoering van merk, huisstijl, website en marketingmiddelen zelf. Zo hoef je niet met verschillende partijen af te stemmen.
+
+**Hoe gebruik je AI?**
+Als creatieve assistent: om sneller richtingen te verkennen, teksten op te zetten en ontwerpen om te zetten naar een werkende website of prototype. Het denkwerk, de smaak en de keuzes blijven van mij en van jou.
+
+**Voor wat voor bedrijven werk je?**
+Voor ondernemers en mkb-bedrijven die iets nieuws in de markt willen zetten of hun uitstraling willen vernieuwen, van startende ondernemers tot gevestigde bedrijven. Daarnaast werk ik als senior product designer voor productteams bij grotere organisaties.

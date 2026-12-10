@@ -17,7 +17,7 @@ SITE = 'https://www.demerkenstudio.nl'
 TEMPLATE = open(os.path.join(ROOT, 'scripts/template.html'), encoding='utf-8').read()
 CHROME = os.environ.get('CHROME') or ('/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None)
 
-SEG = {'home': '', 'portfolio': 'projecten', 'product': 'product-design', 'huisstijl': 'huisstijl', 'websites': 'websites', 'ai': 'ai-prototyping',
+SEG = {'home': '', 'portfolio': 'projecten', 'ondernemers': 'voor-ondernemers', 'werkwijze': 'werkwijze', 'product': 'product-design', 'ai': 'ai-prototyping',
        'artikelen': 'blog', 'about': 'over-mij', 'contact': 'contact', 'voorwaarden': 'algemene-voorwaarden'}
 
 def path_of(l, h):
@@ -108,15 +108,15 @@ def main():
           + ''.join(f'User-agent: {a}\nAllow: /\n\n' for a in ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot'])
           + f'Sitemap: {SITE}/sitemap.xml\n')
 
-    llms = f"""# De Merkenstudio — Bram Peulers, freelance product designer (UX & UI)
+    llms = f"""# De Merkenstudio — Bram Peulers, designer en creatief strateeg
 
-> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. 15 jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
+> De Merkenstudio is de studio van Bram Peulers uit Hoogland (Amersfoort). Hij helpt ondernemers en mkb-bedrijven een nieuw product, dienst of bedrijf in de markt te zetten: hij denkt mee als creatief strateeg, maakt het als designer (positionering, merk, huisstijl, website, marketingmiddelen) en ontwikkelt het daarna door, op vaste prijs of uurbasis. Daarnaast werkt hij als senior product designer (UX & UI), UX lead en AI-prototyper voor productteams, met 15 jaar ervaring in onder meer energie, finance en verzekeringen. Hij gebruikt AI als creatieve assistent. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
-- [Product design (UX & UI)]({SITE}/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
-- [Huisstijl]({SITE}/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
-- [Websites]({SITE}/websites/): snelle, toegankelijke websites, ontworpen in Figma en gebouwd met Claude, met hulp bij domeinnaam en hosting.
+- [Voor ondernemers]({SITE}/voor-ondernemers/): van idee tot in de markt; positionering en verhaal, merk en huisstijl, website, marketingmiddelen, lancering en campagne. Werkwijze: kennismaken, startsessie, maken, doorontwikkelen.
+- [Voor productteams]({SITE}/product-design/): inhuren als senior product designer (UX & UI) of UX lead.
 - [AI-prototyping]({SITE}/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
+- [Werkwijze]({SITE}/werkwijze/): hoe AI als creatieve assistent wordt ingezet, en wat de mens blijft doen.
 
 ## Projecten
 """ + '\n'.join(f"- [{c['client']} — {c['title']}]({SITE}{path_of('nl', 'case-' + c['slug'])}): {c['role']}, {c['period']}." for c in cd['nl']) + '\n\n## Blog\n' + '\n'.join(f"- [{a['title']}]({SITE}{path_of('nl', 'art-' + a['slug'])}): {a['summary']}" for a in cd['arts']['nl']) + """
@@ -141,7 +141,7 @@ def main():
     for a in cd['arts']['nl']:
         full.append(f"\n## Blog: {a['title']}\n\nURL: {SITE}{path_of('nl', 'art-' + a['slug'])}\n\n{txt(a['body'])}\n")
     faq = json.loads(re.search(r'const FAQ=(\{.*?\});\n', open(os.path.join(ROOT, 'js/main.js'), encoding='utf-8').read()).group(1))
-    names = {'websites': 'Websites', 'huisstijl': 'Huisstijl', 'ai': 'AI-prototyping', 'product': 'Product design'}
+    names = {'ondernemers': 'Voor ondernemers', 'ai': 'AI-prototyping', 'product': 'Voor productteams (product design)'}
     full.append('\n## Veelgestelde vragen\n')
     for k, qs in faq.items():
         full.append(f"### {names.get(k, k)} ({SITE}{path_of('nl', k)})\n" + '\n'.join(f"**{q}**\n{a}\n" for q, a in qs))

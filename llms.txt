@@ -1,12 +1,12 @@
-# De Merkenstudio — Bram Peulers, freelance product designer (UX & UI)
+# De Merkenstudio — Bram Peulers, designer en creatief strateeg
 
-> De Merkenstudio is de ontwerpstudio van Bram Peulers, freelance product designer (UX & UI) uit Hoogland (Amersfoort). Hij ontwerpt apps, websites, mijn omgevingen en design systems, en maakt huisstijlen en websites voor ondernemers. 15 jaar ervaring in finance, energie, verzekeringen, zorg, e-commerce, retail en overheid. Persoonlijke portfolio: https://www.brampeulers.com/
+> De Merkenstudio is de studio van Bram Peulers uit Hoogland (Amersfoort). Hij helpt ondernemers en mkb-bedrijven een nieuw product, dienst of bedrijf in de markt te zetten: hij denkt mee als creatief strateeg, maakt het als designer (positionering, merk, huisstijl, website, marketingmiddelen) en ontwikkelt het daarna door, op vaste prijs of uurbasis. Daarnaast werkt hij als senior product designer (UX & UI), UX lead en AI-prototyper voor productteams, met 15 jaar ervaring in onder meer energie, finance en verzekeringen. Hij gebruikt AI als creatieve assistent. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
-- [Product design (UX & UI)](https://www.demerkenstudio.nl/product-design/): onderzoek, klantreizen, prototypes, testen en design systems; inhuren als product designer of UX lead.
-- [Huisstijl](https://www.demerkenstudio.nl/huisstijl/): logo, drukwerk en brand guide, in drie pakketten.
-- [Websites](https://www.demerkenstudio.nl/websites/): snelle, toegankelijke websites, ontworpen in Figma en gebouwd met Claude, met hulp bij domeinnaam en hosting.
+- [Voor ondernemers](https://www.demerkenstudio.nl/voor-ondernemers/): van idee tot in de markt; positionering en verhaal, merk en huisstijl, website, marketingmiddelen, lancering en campagne. Werkwijze: kennismaken, startsessie, maken, doorontwikkelen.
+- [Voor productteams](https://www.demerkenstudio.nl/product-design/): inhuren als senior product designer (UX & UI) of UX lead.
 - [AI-prototyping](https://www.demerkenstudio.nl/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
+- [Werkwijze](https://www.demerkenstudio.nl/werkwijze/): hoe AI als creatieve assistent wordt ingezet, en wat de mens blijft doen.
 
 ## Projecten
 - [Essent — Digitale klantreizen I Use & I Pay](https://www.demerkenstudio.nl/projecten/essent/): UX designer, 2026 – nu.

@@ -364,6 +364,26 @@
       "source": "/media/algemene-voorwaarden-de-merkenstudio.pdf",
       "destination": "/algemene-voorwaarden/",
       "permanent": true
+    },
+    {
+      "source": "/huisstijl",
+      "destination": "/voor-ondernemers/",
+      "permanent": true
+    },
+    {
+      "source": "/huisstijl/",
+      "destination": "/voor-ondernemers/",
+      "permanent": true
+    },
+    {
+      "source": "/websites",
+      "destination": "/voor-ondernemers/",
+      "permanent": true
+    },
+    {
+      "source": "/websites/",
+      "destination": "/voor-ondernemers/",
+      "permanent": true
     }
   ]
 }

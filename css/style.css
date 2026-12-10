@@ -681,3 +681,11 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .faq summary i::after{transform:rotate(90deg)}
 .faq details[open] summary i::after{transform:rotate(0)}
 .faq details p{margin:0 0 26px;max-width:760px;color:var(--ink2);line-height:1.65}
+/* twee deuren op de homepage, hulpkaarten en citaten */
+.doors>a{min-height:260px}
+.doors h3{font-size:clamp(26px,2.4vw,34px)}
+.svc.helps>div h3{margin-top:0}
+.quotes figure{margin:0}
+.quotes blockquote{margin:0 0 20px;font-size:clamp(20px,1.8vw,24px);line-height:1.4}
+.quotes figcaption b{display:block;font-weight:500}
+.quotes figcaption span{font-size:14px;color:var(--mute)}
