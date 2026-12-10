@@ -30,7 +30,7 @@ window.VOORWAARDEN={versie:'9 december 2026',body:`
 <ol>
 <li>De Merkenstudio voert de opdracht zorgvuldig en naar beste vermogen uit. Het gaat om een inspanningsverplichting, tenzij uitdrukkelijk een resultaat is afgesproken.</li>
 <li>De Merkenstudio mag werkzaamheden (deels) laten uitvoeren door derden, zoals een developer of drukkerij, als dat voor een goede uitvoering nodig is.</li>
-<li>Bij een opdracht op uurbasis, bijvoorbeeld als product designer of UX lead binnen een team, werkt De Merkenstudio volgens de afgesproken inzet en planning. Er is geen sprake van een arbeidsovereenkomst of gezagsverhouding.</li>
+<li>Bij een opdracht op uurbasis, bijvoorbeeld als product designer binnen een team, werkt De Merkenstudio volgens de afgesproken inzet en planning. Er is geen sprake van een arbeidsovereenkomst of gezagsverhouding.</li>
 <li>In een vaste prijs voor een ontwerp zijn twee correctierondes inbegrepen, tenzij anders afgesproken. Extra rondes gelden als meerwerk.</li>
 </ol>
 

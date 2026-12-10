@@ -110,11 +110,11 @@ def main():
 
     llms = f"""# De Merkenstudio — Bram Peulers, designer en creatief strateeg
 
-> De Merkenstudio is de studio van Bram Peulers uit Hoogland (Amersfoort). Hij helpt ondernemers en mkb-bedrijven een nieuw product, dienst of bedrijf in de markt te zetten: hij denkt mee als creatief strateeg, maakt het als designer (positionering, merk, huisstijl, website, marketingmiddelen) en ontwikkelt het daarna door, op vaste prijs of uurbasis. Daarnaast werkt hij als senior product designer (UX & UI), UX lead en AI-prototyper voor productteams, met 15 jaar ervaring in onder meer energie, finance en verzekeringen. Hij gebruikt AI als creatieve assistent. Persoonlijke portfolio: https://www.brampeulers.com/
+> De Merkenstudio is de studio van Bram Peulers uit Hoogland (Amersfoort). Hij helpt ondernemers en mkb-bedrijven een nieuw product, dienst of bedrijf in de markt te zetten: hij denkt mee als creatief strateeg, maakt het als designer (positionering, merk, huisstijl, website, marketingmiddelen) en ontwikkelt het daarna door, op vaste prijs of uurbasis. Daarnaast werkt hij als senior product designer (UX & UI) en AI-prototyper voor productteams, met 15 jaar ervaring in onder meer energie, finance en verzekeringen. Hij gebruikt AI als creatieve assistent. Persoonlijke portfolio: https://www.brampeulers.com/
 
 ## Diensten
 - [Voor ondernemers]({SITE}/voor-ondernemers/): van idee tot in de markt; positionering en verhaal, merk en huisstijl, website, marketingmiddelen, lancering en campagne. Werkwijze: kennismaken, startsessie, maken, doorontwikkelen.
-- [Voor productteams]({SITE}/product-design/): inhuren als senior product designer (UX & UI) of UX lead.
+- [Voor productteams]({SITE}/product-design/): inhuren als senior product designer (UX & UI).
 - [AI-prototyping]({SITE}/ai-prototyping/): van idee naar een werkend prototype in echte code, getest met echte klanten (case: Essent).
 - [Werkwijze]({SITE}/werkwijze/): hoe AI als creatieve assistent wordt ingezet, en wat de mens blijft doen.
 
