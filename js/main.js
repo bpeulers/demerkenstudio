@@ -56,7 +56,9 @@ const ICN={rocket:'<path d="M12 15l-3-3c1-3.5 3.5-6.8 9-8 0 0 .3 5.7-6 11z"/><pa
  refresh:'<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>',
  file:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>',
  cube:'<path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5zM3.5 7.25L12 12l8.5-4.75M12 12v9.5"/>'};
-const ic=k=>ICN[k]?`<span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICN[k]}</svg></span>`:'';
+/* iconen staan uit; zet ICON_ON op true om ze weer te tonen */
+const ICON_ON=false;
+const ic=k=>ICON_ON&&ICN[k]?`<span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICN[k]}</svg></span>`:'';
 
 const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Lees meer','briefcase'],
  ['Voor productteams','Je zoekt een senior product designer (UX & UI) in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Lees meer','users']];
