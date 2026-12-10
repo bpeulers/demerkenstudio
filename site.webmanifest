@@ -1,0 +1,20 @@
+{
+  "name": "De Merkenstudio",
+  "short_name": "Merkenstudio",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon-192-2612b.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512-2612b.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
