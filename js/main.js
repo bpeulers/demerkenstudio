@@ -386,7 +386,7 @@ const meta=(attr,key,val)=>setTag(`meta[${attr}="${key}"]`,()=>{const m=document
 const link=(rel,hreflang,href)=>setTag(`link[rel="${rel}"]`+(hreflang?`[hreflang="${hreflang}"]`:''),()=>{const m=document.createElement('link');m.rel=rel;if(hreflang)m.hreflang=hreflang;return m}).href=href;
 const SVCLD={ondernemers:'Creatieve strategie, merk, website en marketing voor ondernemers',product:'Product design (UX & UI)',huisstijl:'Huisstijl en logo ontwerpen',websites:'Website laten maken',ai:'AI-prototyping'};
 function setHead(r,h){
-  const url=SITE+pathOf(LANG,h), img=SITE+'/og-image-2612b.jpg';
+  const url=SITE+pathOf(LANG,h), img=SITE+'/og-image-2612c.jpg';
   document.title=r.full; meta('name','description',r.desc);
   link('canonical',null,url);
   meta('property','og:title',r.full); meta('property','og:description',r.desc); meta('property','og:url',url); meta('property','og:type',(r.c||r.a)?'article':'website');
