@@ -699,3 +699,9 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .doors .dbtn{align-self:flex-start;margin-top:auto}
 .doors .dbtn em{font-style:normal;display:inline-block;transition:transform .3s var(--out)}
 .doors>a:hover .dbtn em{transform:translateX(4px)}
+/* iconen zonder cirkel en achtergrond: alleen het lijnicoon, in de tekstkleur (wit in donkere modus) */
+.cic{width:auto;height:auto;border:0;border-radius:0;background:none;display:block;color:var(--ink);margin-bottom:14px}
+.cic svg{width:28px;height:28px;display:block;stroke-width:1.5}
+.svc>div>.cic,.svc>a>.cic{margin-bottom:4px}
+.svc>a:hover .cic{border:0}
+.cic{align-self:flex-start;text-align:left}.cic svg{margin:0}
