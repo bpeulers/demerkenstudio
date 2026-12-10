@@ -280,14 +280,10 @@ werkwijze:()=>`
 <section class="sec">
  <div class="svc">${[['Wat AI doet','Snel richtingen en varianten verkennen, eerste teksten en beelden maken, onderzoek samenvatten en ontwerpen omzetten naar een werkende website of prototype.'],['Wat ik doe','Het gesprek met jou, de strategie, de smaak en de keuzes. Ik bepaal wat goed is, stuur bij en ben verantwoordelijk voor het eindresultaat.'],['Wat jij eraan hebt','Sneller iets zien en voelen, meer opties om uit te kiezen, eerder feedback van klanten en meer tijd voor wat echt telt.']].map((x,i)=>`<div class="rv d${i+1}">${ic(['sparkles','user','check'][i])}<span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
 </section>
-<section class="sec"><div class="split">
- <div><h2 class="h2">${L(['Zo ziet dat er','in de <span class="grad">praktijk</span> uit.'])}</h2></div>
- <div class="prose rv d1">
- <h3 class="h3">Merk en huisstijl</h3><p>In plaats van twee of drie richtingen verken ik er in korte tijd veel meer. Samen kiezen we de sterkste, die ik daarna met de hand verfijn tot een merk dat echt van jou is.</p>
- <h3 class="h3" style="margin-top:28px">Teksten en verhaal</h3><p>AI helpt me snel eerste versies te maken van je verhaal, webteksten en campagnes. Ik scherp ze aan tot ze klinken zoals jij.</p>
- <h3 class="h3" style="margin-top:28px">Websites</h3><p>Ik ontwerp je website in Figma en bouw hem daarna met Claude. Zonder WordPress, dus snel, veilig en zonder plug-ins die verouderen.</p>
- <h3 class="h3" style="margin-top:28px">Prototypes</h3><p>Voor apps en digitale producten zet ik ontwerpen om naar werkende prototypes in echte code, die we testen met echte gebruikers. <a class="ulink" href="#ai">Meer over AI-prototyping</a></p>
- </div></div></section>
+<section class="sec">
+ <div class="stack-h"><h2 class="h2">${L(['Zo ziet dat er','in de <span class="grad">praktijk</span> uit.'])}</h2></div>
+ <div class="svc s4 prak">${[['Merk en huisstijl','In plaats van twee of drie richtingen verken ik er in korte tijd veel meer. Samen kiezen we de sterkste, die ik daarna met de hand verfijn tot een merk dat echt van jou is.'],['Teksten en verhaal','AI helpt me snel eerste versies te maken van je verhaal, webteksten en campagnes. Ik scherp ze aan tot ze klinken zoals jij.'],['Websites','Ik ontwerp je website in Figma en bouw hem daarna met Claude. Zonder WordPress, dus snel, veilig en zonder plug-ins die verouderen.'],['Prototypes','Voor apps en digitale producten zet ik ontwerpen om naar werkende prototypes in echte code, die we testen met echte gebruikers.','#ai','Meer over AI-prototyping']].map((x,i)=>`<div class="rv d${i%2+1}"><span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p>${x[2]?`<a class="btn ghost" href="${x[2]}" data-c="link">${x[3]}</a>`:''}</div>`).join('')}</div>
+</section>
 <section class="wide vsec rv"><video src="/media/2611-essent-prototype-mockup.mp4" autoplay muted loop playsinline preload="metadata"></video><p class="vcap">Werkend prototype voor de app van Essent, gemaakt met AI (concept)</p></section>
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Wat AI <span class="grad">niet</span> doet.'])}</h2></div>
