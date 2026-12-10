@@ -705,3 +705,4 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .svc>div>.cic,.svc>a>.cic{margin-bottom:4px}
 .svc>a:hover .cic{border:0}
 .cic{align-self:flex-start;text-align:left}.cic svg{margin:0}
+.eyb{margin:0 0 18px;color:var(--a2)}

@@ -79,8 +79,8 @@ const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data
 /* pakketkaarten (huisstijl & websites) */
 const pkgs=(list,note,icons=[])=>`<div class="svc pkgs">${list.map((p,i)=>`<div class="rv d${i%3+1}">${ic(icons[i])}<span class="label">${p[0]}</span><h3 class="h3">${p[1]}</h3><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="#contact" data-c="link">Neem contact op</a></div>`).join('')}</div>${note?`<p class="mute rv pnote">${note}</p>`:''}`;
 /* kop + beeld voor dienstpagina's */
-const sph=(lines,lead,img,alt)=>`<section class="ph sph"><h1 class="h1">${L(lines)}</h1><div class="sgrid"><p class="lead rv d2">${lead}</p><div class="spic rv d2">${media(img,'r45 pf',true,alt)}</div></div></section>`;
-const sphw=(lines,lead,img,alt,r='r169')=>`<section class="ph sphw"><h1 class="h1">${L(lines)}</h1><p class="lead rv d2">${lead}</p></section><section class="wide rv">${media(img,r+' pf',true,alt)}</section>`;
+const sph=(lines,lead,img,alt,eb='')=>`<section class="ph sph">${eb?`<p class="label eyb rv">${eb}</p>`:''}<h1 class="h1">${L(lines)}</h1><div class="sgrid"><p class="lead rv d2">${lead}</p><div class="spic rv d2">${media(img,'r45 pf',true,alt)}</div></div></section>`;
+const sphw=(lines,lead,img,alt,r='r169',eb='')=>`<section class="ph sphw">${eb?`<p class="label eyb rv">${eb}</p>`:''}<h1 class="h1">${L(lines)}</h1><p class="lead rv d2">${lead}</p></section><section class="wide rv">${media(img,r+' pf',true,alt)}</section>`;
 const gal=(big,pair,alt,r2='r43')=>`<section class="gal"><div class="rv">${media(big,'r169 pf',true,alt)}</div><div class="gal2">${pair.map((k,i)=>`<div class="rv d${i+1}">${media(k,r2+' pf',true,alt)}</div>`).join('')}</div></section>`;
 const caseRow=(slugs)=>`<div class="slider wsl rv"><div class="strack" tabindex="0" aria-label="Cases">${slugs.map(s=>CASES.find(c=>c.slug===s)).filter(Boolean).map((c,i)=>card(c,i).replace('class="card rv','class="card wcard')).join('')}</div><div class="snav"><span class="label"><b class="sn">1</b> / ${slugs.length}</span><button class="sp" aria-label="Vorige case">←</button><button class="sx" aria-label="Volgende case">→</button></div></div>`;
 
@@ -135,7 +135,7 @@ portfolio:()=>{const cnt=k=>k==='all'?PF.length:PF.filter(p=>p[3].split(' ').inc
 </div>${closer()}`},
 
 product:()=>`
-${sph(['Product design','(UX & <span class="grad">UI</span>).'],'Als product designer help ik bedrijven met het ontwerpen van digitale producten. Op deze pagina lees je wat product design is, waarvoor je me kunt inhuren en hoe ik werk.','2612-bram-portret-profiel-bw','Portret van Bram Peulers')}
+${sph(['Product design','(UX & <span class="grad">UI</span>).'],'Als product designer help ik bedrijven met het ontwerpen van digitale producten. Op deze pagina lees je wat product design is, waarvoor je me kunt inhuren en hoe ik werk.','2612-bram-portret-profiel-bw','Portret van Bram Peulers','Voor productteams')}
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Wat is','<span class="grad">product design</span>?'])}</h2></div>
  <div class="prose rv d1"><p>Product design richt zich op het verbeteren van de klantervaring van producten en diensten. Het omvat onderzoeken, prototypen, testen en optimaliseren van interfaces, zodat er een naadloze gebruikerservaring ontstaat. Een product designer zorgt dat een product aansluit bij de behoeften van de gebruiker én bij de esthetische verwachtingen, met oog voor bruikbaarheid, toegankelijkheid en wenselijkheid.</p>
@@ -243,7 +243,7 @@ ${sphw(['Van idee naar een','<span class="grad">werkend</span> prototype.'],'Met
 <div class="relgrid">${['prototype-figma-ai','prompts-figma-prototype','wanneer-geen-ai-prototype'].map(sl=>ARTS.find(x=>x.slug===sl)).filter(Boolean).map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${faq('ai')}${closer()}`,
 
 ondernemers:()=>`
-${sphw(['Van idee tot','<span class="grad">in de markt</span>.'],'Je wilt een nieuw product, een nieuwe dienst of je bedrijf in de markt zetten, en je zoekt iemand die meedenkt én het maakt. Ik help je bepalen wat je nodig hebt, maak het, en ontwikkel het daarna samen met je door.','1612-brainstorm2','Ondernemer voor een wand met ideeën, schetsen en inspiratie')}
+${sphw(['Van idee tot','<span class="grad">in de markt</span>.'],'Je wilt een nieuw product, een nieuwe dienst of je bedrijf in de markt zetten, en je zoekt iemand die meedenkt én het maakt. Ik help je bepalen wat je nodig hebt, maak het, en ontwikkel het daarna samen met je door.','1612-brainstorm2','Ondernemer voor een wand met ideeën, schetsen en inspiratie','r169','Voor ondernemers')}
 <section class="sec">
  <h2 class="h2" style="margin-bottom:clamp(32px,4vw,56px)">${L(['Herken je <span class="grad">dit</span>?'])}</h2>
  <div class="svc">${[['Je lanceert iets nieuws','Een product, dienst of nieuw bedrijf moet straks de markt op. Je hebt het idee, maar nog geen naam, merk, website of verhaal dat het goed laat zien.'],['Je bent gegroeid, je uitstraling niet','Je bedrijf is volwassen geworden, maar je logo, website en materialen passen daar niet meer bij. Klanten zien niet wat je echt waard bent.'],['Je weet niet precies wat je nodig hebt','Een nieuwe website? Een campagne? Eerst je verhaal scherp? Dat is heel normaal. Juist daar begin ik: samen uitzoeken wat écht helpt.']].map((x,i)=>`<div class="rv d${i+1}">${ic(['rocket','trend','compass'][i])}<span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
