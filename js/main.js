@@ -100,17 +100,18 @@ home:()=>`
   <div class="pic rv d2">${media('2612-bram-portret-home-bw5','r45 pf',true,'Portret van Bram Peulers, De Merkenstudio').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
 </section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>
+<section class="sec">
+  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kan ik je mee helpen?'])}</h2>
+  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link">${ic(d[4])}<span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="btn ghost dbtn">${d[3]} <em>→</em></span></a>`).join('')}</div>
+  <div class="cta rv"><p class="h3" style="margin:0">Ik werk met AI als mijn <span class="grad">creatieve assistent</span>. Zo zie je sneller resultaat en meer opties.</p><a class="btn ghost" href="#werkwijze" data-c="link">Zo werk ik</a></div>
+</section>
 <section class="grow"><div class="media ok gcar" id="grow" aria-roledescription="carrousel" aria-label="Uitgelicht werk"><div class="gstack">${HERO.map((h,i)=>`<a class="gs${i?'':' on'}" href="#case-${h[1]}" tabindex="${i?-1:0}" data-c="view"><img src="/media/${h[0]}.webp" alt="${h[2]}" ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async"></a>`).join('')}</div>
 <div class="gbar"><span class="gcap" id="gcap">${HERO[0][2]}</span></div></div><div class="snav gnav"><span class="label"><b class="sn" id="gn">1</b> / ${HERO.length}</span><button class="sp" id="gp" aria-label="Vorig project">←</button><button class="sx" id="gx" aria-label="Volgend project">→</button></div></section>
 <section class="sec">
   <div class="head"><h2 class="h2">${L(['De laatste projecten'])}</h2><a class="ulink rv" href="#portfolio">Alle projecten →</a></div>
   ${caseRow(HOMECASES.map(c=>c.slug))}
 </section>
-<section class="sec">
-  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kan ik je mee helpen?'])}</h2>
-  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link">${ic(d[4])}<span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="btn ghost dbtn">${d[3]} <em>→</em></span></a>`).join('')}</div>
-  <div class="cta rv"><p class="h3" style="margin:0">Ik werk met AI als mijn <span class="grad">creatieve assistent</span>. Zo zie je sneller resultaat en meer opties.</p><a class="btn ghost" href="#werkwijze" data-c="link">Zo werk ik</a></div>
-</section>
+
 <section class="sec"><div class="split hab">
   <div class="rv">${media('2611-bram-peulers-brug','r43 pf',true,'Bram Peulers, het gezicht achter De Merkenstudio')}</div>
   <div class="prose rv d1"><span class="label">Over mij</span><h2 class="h2" style="margin:14px 0 24px">${L(['Het gezicht achter','De <span class="grad">Merkenstudio</span>.'])}</h2>
