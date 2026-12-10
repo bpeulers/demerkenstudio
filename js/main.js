@@ -321,9 +321,9 @@ about:()=>`
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
 contact:()=>`
-<section class="kgrid">
- <div><h1 class="h1">${L(['Zin om','<span class="grad">kennis</span> te maken?'])}</h1>
- <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Op zoek naar een designer die met je meedenkt, de juiste vragen stelt en je klant centraal zet? Of heb je een vraag over een huisstijl of website? Neem gerust contact op.</p>
+<section class="kgrid kg2">
+ <div class="kintro"><h1 class="h1">${L(['Zin om','<span class="grad">kennis</span> te maken?'])}</h1>
+ <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Op zoek naar een designer die met je meedenkt, de juiste vragen stelt en je klant centraal zet? Of heb je een vraag over een huisstijl of website? Neem gerust contact op.</p></div>
  <div class="clinks rv d3"><div class="cme"><img src="/media/2612-bram-portret-home-bw5.webp" alt="Portret van Bram Peulers" width="88" height="88" decoding="async"><div><b>Bram Peulers</b><span>Eigenaar De Merkenstudio</span></div></div><span class="label">Direct contact</span>
   <span class="cloc">Kraailand 21, Hoogland (Amersfoort)</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
@@ -331,7 +331,7 @@ contact:()=>`
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
   <span class="cloc mute">KVK 88593541 · <a class="ulink" href="#voorwaarden">Algemene voorwaarden</a></span>
- </div></div>
+ </div>
  <form class="form rv d2" id="form" novalidate>
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Naam</span><input name="n" id="f-n" required placeholder="Je naam" autocomplete="name"></label>

@@ -728,3 +728,13 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
   .tl li::before{top:44px;bottom:0;left:22px;right:auto;width:1px;height:auto;background:linear-gradient(180deg,var(--a2),var(--cg2))}
   .tl li:last-child{padding-bottom:0}
 }
+/* contactpagina: intro links, profielkaart rechtsboven, formulier breed eronder */
+.kg2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);row-gap:clamp(36px,4vw,64px);align-items:start;min-height:0}
+.kg2 .clinks{margin-top:0}
+.kg2 .form{grid-column:1/-1;margin-top:0;padding:clamp(32px,4vw,60px);gap:34px 36px}
+.kg2 .form .label{font-size:12px}
+.kg2 .form input,.kg2 .form select,.kg2 .form textarea{font-size:18px;padding:14px 0}
+.kg2 .form textarea{min-height:220px}
+.kg2 .form .btn{padding:16px 30px;font-size:15px}
+@media (max-width:900px){.kg2{grid-template-columns:minmax(0,1fr)}.kg2 .form{grid-template-columns:minmax(0,1fr)}}
+.kg2 .clinks{width:100%;max-width:none;justify-self:stretch;align-self:start}
