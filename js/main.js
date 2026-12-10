@@ -58,8 +58,8 @@ const ICN={rocket:'<path d="M12 15l-3-3c1-3.5 3.5-6.8 9-8 0 0 .3 5.7-6 11z"/><pa
  cube:'<path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5zM3.5 7.25L12 12l8.5-4.75M12 12v9.5"/>'};
 const ic=k=>ICN[k]?`<span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICN[k]}</svg></span>`:'';
 
-const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Bekijk hoe ik ondernemers help','briefcase'],
- ['Voor productteams','Je zoekt een senior product designer (UX & UI) in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Bekijk wat ik voor teams doe','users']];
+const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Lees meer','briefcase'],
+ ['Voor productteams','Je zoekt een senior product designer (UX & UI) in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Lees meer','users']];
 const SVC=[['Product design (UX & UI)','Apps, websites en mijn omgevingen die aansluiten bij wat gebruikers echt nodig hebben. Van onderzoek en klantreizen tot prototypes, testen en een schaalbaar design system.','product'],
  ['Huisstijl','Een herkenbaar logo en een huisstijl die past bij de identiteit van je merk. Van visitekaartje en brochure tot een complete brand guide.','huisstijl'],
  ['Websites','Snelle, strakke en toegankelijke websites die goed vindbaar zijn in Google. Ontworpen in Figma, gebouwd met Claude.','websites'],
@@ -106,7 +106,7 @@ home:()=>`
 </section>
 <section class="sec">
   <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kan ik je mee helpen?'])}</h2>
-  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link">${ic(d[4])}<span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="bmore">${d[3]} <em>→</em></span></a>`).join('')}</div>
+  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link">${ic(d[4])}<span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="btn ghost dbtn">${d[3]} <em>→</em></span></a>`).join('')}</div>
   <div class="cta rv"><p class="h3" style="margin:0">Ik werk met AI als mijn <span class="grad">creatieve assistent</span>. Zo zie je sneller resultaat en meer opties.</p><a class="btn ghost" href="#werkwijze" data-c="link">Zo werk ik</a></div>
 </section>
 <section class="sec"><div class="split hab">

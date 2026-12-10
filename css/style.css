@@ -695,3 +695,7 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .svc>div>.cic,.svc>a>.cic{margin-bottom:6px}
 .steps li .cic{order:-1;margin-bottom:0}
 .svc>a:hover .cic{border-color:color-mix(in srgb,var(--a2) 55%,transparent);color:var(--a2)}
+/* knoppen onder de twee ingangen op de homepage */
+.doors .dbtn{align-self:flex-start;margin-top:auto}
+.doors .dbtn em{font-style:normal;display:inline-block;transition:transform .3s var(--out)}
+.doors>a:hover .dbtn em{transform:translateX(4px)}
