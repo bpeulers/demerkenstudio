@@ -332,6 +332,7 @@ contact:()=>`
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
   <span class="cloc mute">KVK 88593541 · <a class="ulink" href="#voorwaarden">Algemene voorwaarden</a></span>
  </div>
+ <h2 class="h2 kft">${L(['Stuur me een <span class="grad">bericht</span>'])}</h2>
  <form class="form rv d2" id="form" novalidate>
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Naam</span><input name="n" id="f-n" required placeholder="Je naam" autocomplete="name"></label>
