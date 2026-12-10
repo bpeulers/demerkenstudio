@@ -689,3 +689,9 @@ section.wide .media.pf,.gal .media.pf{border-radius:clamp(16px,2vw,28px)}
 .quotes blockquote{margin:0 0 20px;font-size:clamp(20px,1.8vw,24px);line-height:1.4}
 .quotes figcaption b{display:block;font-weight:500}
 .quotes figcaption span{font-size:14px;color:var(--mute)}
+/* lijniconen in de kaarten (zelfde stijl als het icoon van de donkere modus) */
+.cic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,transparent);color:var(--ink);margin-bottom:18px;flex:none}
+.cic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc>div>.cic,.svc>a>.cic{margin-bottom:6px}
+.steps li .cic{order:-1;margin-bottom:0}
+.svc>a:hover .cic{border-color:color-mix(in srgb,var(--a2) 55%,transparent);color:var(--a2)}

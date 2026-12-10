@@ -32,8 +32,34 @@ const PF=[...CD.map(c=>[c.thumb,c.client,c.title,c.cat,'case:'+c.slug]),
 const CAT={all:'Alle',apps:'Apps',web:'Websites',portal:'Portalen & dashboards',ds:'Design systems',brand:'Huisstijl'};
 
 /* drie diensten van De Merkenstudio */
-const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Bekijk hoe ik ondernemers help'],
- ['Voor productteams','Je zoekt een senior product designer (UX & UI) in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Bekijk wat ik voor teams doe']];
+/* lijniconen voor de kaarten, in dezelfde stijl als het icoon van de donkere modus */
+const ICN={rocket:'<path d="M12 15l-3-3c1-3.5 3.5-6.8 9-8 0 0 .3 5.7-6 11z"/><path d="M9 12H5.5l2-3.5H11M12 15v3.5l3.5-2V13M6.5 17.5c-1 1-1.5 3-1.5 3s2-.5 3-1.5"/>',
+ trend:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
+ compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+ target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+ pentool:'<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/>',
+ browser:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/>',
+ megaphone:'<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>',
+ flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+ phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+ briefcase:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>',
+ users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.6.8 2.7 2.6 3 5.2"/>',
+ sparkles:'<path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.2-6 8-6s7 2 8 6"/>',
+ check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/>',
+ cursor:'<path d="M4 4l7 17 2.5-7.5L21 11z"/>',
+ zap:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+ flask:'<path d="M9 3h6M10 3v6l-5.5 9.5a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9V3M7 15h10"/>',
+ chat:'<path d="M21 12a8 8 0 0 1-11.8 7L4 20.5l1.5-4.6A8 8 0 1 1 21 12z"/>',
+ bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+ pen:'<path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/>',
+ refresh:'<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>',
+ file:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>',
+ cube:'<path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5zM3.5 7.25L12 12l8.5-4.75M12 12v9.5"/>'};
+const ic=k=>ICN[k]?`<span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICN[k]}</svg></span>`:'';
+
+const DOORS=[['Voor ondernemers','Je wilt een nieuw product, dienst of bedrijf in de markt zetten en zoekt iemand die meedenkt én maakt. Van positionering en merk tot website en marketingmiddelen.','ondernemers','Bekijk hoe ik ondernemers help','briefcase'],
+ ['Voor productteams','Je zoekt een senior product designer (UX & UI) in je team, of wilt een idee in een paar weken testen met een werkend AI-prototype.','product','Bekijk wat ik voor teams doe','users']];
 const SVC=[['Product design (UX & UI)','Apps, websites en mijn omgevingen die aansluiten bij wat gebruikers echt nodig hebben. Van onderzoek en klantreizen tot prototypes, testen en een schaalbaar design system.','product'],
  ['Huisstijl','Een herkenbaar logo en een huisstijl die past bij de identiteit van je merk. Van visitekaartje en brochure tot een complete brand guide.','huisstijl'],
  ['Websites','Snelle, strakke en toegankelijke websites die goed vindbaar zijn in Google. Ontworpen in Figma, gebouwd met Claude.','websites'],
@@ -51,7 +77,7 @@ const closer=(cs)=>`<section class="closer"><p class="label rv">Interesse? Neem 
 const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data-c="view">${media(c.img,'r45',true,c.client+' — '+c.title)}<div class="meta"><b>${c.client} — ${c.title}</b><span class="mute">${c.year}</span></div><p>${c.short}</p><div class="tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div></a>`;
 
 /* pakketkaarten (huisstijl & websites) */
-const pkgs=(list,note)=>`<div class="svc pkgs">${list.map((p,i)=>`<div class="rv d${i%3+1}"><span class="label">${p[0]}</span><h3 class="h3">${p[1]}</h3><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="#contact" data-c="link">Neem contact op</a></div>`).join('')}</div>${note?`<p class="mute rv pnote">${note}</p>`:''}`;
+const pkgs=(list,note,icons=[])=>`<div class="svc pkgs">${list.map((p,i)=>`<div class="rv d${i%3+1}">${ic(icons[i])}<span class="label">${p[0]}</span><h3 class="h3">${p[1]}</h3><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="#contact" data-c="link">Neem contact op</a></div>`).join('')}</div>${note?`<p class="mute rv pnote">${note}</p>`:''}`;
 /* kop + beeld voor dienstpagina's */
 const sph=(lines,lead,img,alt)=>`<section class="ph sph"><h1 class="h1">${L(lines)}</h1><div class="sgrid"><p class="lead rv d2">${lead}</p><div class="spic rv d2">${media(img,'r45 pf',true,alt)}</div></div></section>`;
 const sphw=(lines,lead,img,alt,r='r169')=>`<section class="ph sphw"><h1 class="h1">${L(lines)}</h1><p class="lead rv d2">${lead}</p></section><section class="wide rv">${media(img,r+' pf',true,alt)}</section>`;
@@ -80,7 +106,7 @@ home:()=>`
 </section>
 <section class="sec">
   <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kan ik je mee helpen?'])}</h2>
-  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link"><span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="bmore">${d[3]} <em>→</em></span></a>`).join('')}</div>
+  <div class="svc svc2 doors">${DOORS.map((d,i)=>`<a class="rv d${i+1}" href="#${d[2]}" data-c="link">${ic(d[4])}<span class="label">0${i+1}</span><h3 class="h3">${d[0]}</h3><p>${d[1]}</p><span class="bmore">${d[3]} <em>→</em></span></a>`).join('')}</div>
   <div class="cta rv"><p class="h3" style="margin:0">Ik werk met AI als mijn <span class="grad">creatieve assistent</span>. Zo zie je sneller resultaat en meer opties.</p><a class="btn ghost" href="#werkwijze" data-c="link">Zo werk ik</a></div>
 </section>
 <section class="sec"><div class="split hab">
@@ -118,7 +144,7 @@ ${sph(['Product design','(UX & <span class="grad">UI</span>).'],'Als product des
 <section class="sec"><div class="head"><h2 class="h2">${L(['Cases waar ik trots op ben'])}</h2><a class="ulink rv" href="#portfolio">Alle projecten →</a></div>${caseRow(['essent','achmea','interpolis','eneco','ockto-ds'])}</section>
 <section class="sec">
  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Waar kun je me voor inhuren?'])}</h2>
- <div class="svc svc2">${[['Product designer (UX & UI)','Ik kruip in de huid van eindgebruikers en test innovatieve concepten, met de focus op een optimale user experience. Nieuwe inzichten maak ik concreet met prototypes, die ik toets bij de doelgroep. Ook verzorg ik de overdracht van design naar development met design systems, user flows en prototypes.','#contact','Neem contact op'],['AI-prototyping','Ik zet een idee in een paar weken om naar een werkend prototype in echte code, met realistische data en interactie. Zo test je met echte gebruikers iets dat aanvoelt als het echte product, en beslis je op basis van feedback in plaats van aannames.','#ai','Meer over AI-prototyping']].map((s,i)=>`<div class="rv d${i+1}"><span class="label">0${i+1}</span><h3 class="h3">${s[0]}</h3><p>${s[1]}</p><a class="btn ghost" href="${s[2]}" data-c="link">${s[3]}</a></div>`).join('')}</div>
+ <div class="svc svc2">${[['Product designer (UX & UI)','Ik kruip in de huid van eindgebruikers en test innovatieve concepten, met de focus op een optimale user experience. Nieuwe inzichten maak ik concreet met prototypes, die ik toets bij de doelgroep. Ook verzorg ik de overdracht van design naar development met design systems, user flows en prototypes.','#contact','Neem contact op'],['AI-prototyping','Ik zet een idee in een paar weken om naar een werkend prototype in echte code, met realistische data en interactie. Zo test je met echte gebruikers iets dat aanvoelt als het echte product, en beslis je op basis van feedback in plaats van aannames.','#ai','Meer over AI-prototyping']].map((s,i)=>`<div class="rv d${i+1}">${ic(['cursor','sparkles'][i])}<span class="label">0${i+1}</span><h3 class="h3">${s[0]}</h3><p>${s[1]}</p><a class="btn ghost" href="${s[2]}" data-c="link">${s[3]}</a></div>`).join('')}</div>
 </section>
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Mijn ervaring als','<span class="grad">product designer</span>.'])}</h2></div>
@@ -209,10 +235,10 @@ ${sphw(['Van idee naar een','<span class="grad">werkend</span> prototype.'],'Met
 </div></section>
 <section class="sec">
  <h2 class="h2 center" style="margin-bottom:clamp(40px,5vw,72px)">${L(['Zo kun je me inzetten'])}</h2>
- ${pkgs([['01','Prototype-sprint',['Eén vraag of flow, uitgewerkt tot werkend prototype','Gebouwd op je bestaande ontwerp of design system','Realistische data en interactie','Klaar om te delen via een link']],['02','Van idee naar getest prototype',['Workshop met team en beslissers','Meerdere richtingen als werkend prototype','Test met vijf tot acht klanten','Advies en gekozen richting, klaar voor development']],['03','Prototyping in je team',['Ik draai mee in één of meerdere productteams','Prototypes en tests als vast onderdeel van het werk','Je team leert zelf werken met AI-prototyping','Voor een paar weken tot een jaar of langer']]])}
+ ${pkgs([['01','Prototype-sprint',['Eén vraag of flow, uitgewerkt tot werkend prototype','Gebouwd op je bestaande ontwerp of design system','Realistische data en interactie','Klaar om te delen via een link']],['02','Van idee naar getest prototype',['Workshop met team en beslissers','Meerdere richtingen als werkend prototype','Test met vijf tot acht klanten','Advies en gekozen richting, klaar voor development']],['03','Prototyping in je team',['Ik draai mee in één of meerdere productteams','Prototypes en tests als vast onderdeel van het werk','Je team leert zelf werken met AI-prototyping','Voor een paar weken tot een jaar of langer']]],'',['zap','flask','users'])}
 </section>
 <section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['Hoe ga ik te werk?'])}</h2><p class="mute rv" style="margin:0 0 40px">Een indicatief traject van een paar weken. Elke opdracht is anders; het ritme blijft.</p>
- <ol class="steps">${['Samen scherp krijgen — een workshop met team en beslissers: wat is het probleem, voor wie, en wanneer is het een succes?','Snel tastbaar maken — met AI meerdere richtingen bouwen als werkend prototype.','Testen en kiezen — valideren met echte gebruikers en samen met beslissers een richting kiezen.','Vastleggen en overdragen — het gekozen concept uitwerken, klaar voor development.'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
+ <ol class="steps">${['Samen scherp krijgen — een workshop met team en beslissers: wat is het probleem, voor wie, en wanneer is het een succes?','Snel tastbaar maken — met AI meerdere richtingen bouwen als werkend prototype.','Testen en kiezen — valideren met echte gebruikers en samen met beslissers een richting kiezen.','Vastleggen en overdragen — het gekozen concept uitwerken, klaar voor development.'].map((s,i)=>`<li class="rv">${ic(['users','cube','check','file'][i])}${s}</li>`).join('')}</ol></section>
 <section class="wrap relart"><div class="head"><h2 class="h2">${L(['Meer over <span class="grad">AI-prototyping</span>'])}</h2><a class="ulink rv" href="#artikelen">Alle blogs →</a></div>
 <div class="relgrid">${['prototype-figma-ai','prompts-figma-prototype','wanneer-geen-ai-prototype'].map(sl=>ARTS.find(x=>x.slug===sl)).filter(Boolean).map(x=>`<a class="relcard rv" href="#art-${x.slug}" data-c="view">${media(x.img,'r43',false,x.title)}<span class="label">${x.cat}</span><h3>${x.title}</h3><p>${x.summary}</p></a>`).join('')}</div></section>${faq('ai')}${closer()}`,
 
@@ -220,16 +246,16 @@ ondernemers:()=>`
 ${sphw(['Van idee tot','<span class="grad">in de markt</span>.'],'Je wilt een nieuw product, een nieuwe dienst of je bedrijf in de markt zetten, en je zoekt iemand die meedenkt én het maakt. Ik help je bepalen wat je nodig hebt, maak het, en ontwikkel het daarna samen met je door.','1612-brainstorm2','Ondernemer voor een wand met ideeën, schetsen en inspiratie')}
 <section class="sec">
  <h2 class="h2" style="margin-bottom:clamp(32px,4vw,56px)">${L(['Herken je <span class="grad">dit</span>?'])}</h2>
- <div class="svc">${[['Je lanceert iets nieuws','Een product, dienst of nieuw bedrijf moet straks de markt op. Je hebt het idee, maar nog geen naam, merk, website of verhaal dat het goed laat zien.'],['Je bent gegroeid, je uitstraling niet','Je bedrijf is volwassen geworden, maar je logo, website en materialen passen daar niet meer bij. Klanten zien niet wat je echt waard bent.'],['Je weet niet precies wat je nodig hebt','Een nieuwe website? Een campagne? Eerst je verhaal scherp? Dat is heel normaal. Juist daar begin ik: samen uitzoeken wat écht helpt.']].map((x,i)=>`<div class="rv d${i+1}"><span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+ <div class="svc">${[['Je lanceert iets nieuws','Een product, dienst of nieuw bedrijf moet straks de markt op. Je hebt het idee, maar nog geen naam, merk, website of verhaal dat het goed laat zien.'],['Je bent gegroeid, je uitstraling niet','Je bedrijf is volwassen geworden, maar je logo, website en materialen passen daar niet meer bij. Klanten zien niet wat je echt waard bent.'],['Je weet niet precies wat je nodig hebt','Een nieuwe website? Een campagne? Eerst je verhaal scherp? Dat is heel normaal. Juist daar begin ik: samen uitzoeken wat écht helpt.']].map((x,i)=>`<div class="rv d${i+1}">${ic(['rocket','trend','compass'][i])}<span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
 </section>
 <section class="sec">
  <div class="split"><div><h2 class="h2">${L(['Waar ik je mee','<span class="grad">help</span>.'])}</h2></div>
  <div class="prose rv d1"><p>Geen vaste pakketten, maar wat jouw plan nodig heeft. Ik ben je vaste aanspreekpunt: ik denk mee als strateeg en maak het als designer. Bijvoorbeeld:</p></div></div>
- <div class="svc helps">${[['Positionering en verhaal','Voor wie ben je er, wat maakt je anders en hoe vertel je dat? De basis onder alles wat volgt.'],['Merk en huisstijl','Een naam, logo en huisstijl die passen bij wie je bent, vastgelegd in een heldere brand guide.'],['Website','Een snelle, toegankelijke website die goed vindbaar is in Google en AI-tools. Ontworpen in Figma, gebouwd met Claude.'],['Marketingmiddelen','Presentaties, flyers, social media, advertenties en drukwerk in één herkenbare lijn.'],['Lancering en campagne','Het plan en de middelen om je nieuwe product of dienst onder de aandacht te brengen.'],['Digitale producten','Een app, klantportaal of tool nodig? Daar ben ik als senior product designer (UX & UI) thuis in.']].map((x,i)=>`<div class="rv d${i%3+1}"><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+ <div class="svc helps">${[['Positionering en verhaal','Voor wie ben je er, wat maakt je anders en hoe vertel je dat? De basis onder alles wat volgt.'],['Merk en huisstijl','Een naam, logo en huisstijl die passen bij wie je bent, vastgelegd in een heldere brand guide.'],['Website','Een snelle, toegankelijke website die goed vindbaar is in Google en AI-tools. Ontworpen in Figma, gebouwd met Claude.'],['Marketingmiddelen','Presentaties, flyers, social media, advertenties en drukwerk in één herkenbare lijn.'],['Lancering en campagne','Het plan en de middelen om je nieuwe product of dienst onder de aandacht te brengen.'],['Digitale producten','Een app, klantportaal of tool nodig? Daar ben ik als senior product designer (UX & UI) thuis in.']].map((x,i)=>`<div class="rv d${i%3+1}">${ic(['target','pentool','browser','megaphone','flag','phone'][i])}<h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
 </section>
 ${gal('2203-merkenstudio',['2209-groeicoaching-1','1607-brandguid-melrose-2'],'Werk van De Merkenstudio voor ondernemers','r11')}
 <section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['Zo werken we <span class="grad">samen</span>'])}</h2><p class="mute rv" style="margin:0 0 40px">Een vaste prijs of op uurbasis: we kiezen samen wat het beste past.</p>
- <ol class="steps">${['Kennismaken — een vrijblijvend gesprek over je plannen. Wat wil je bereiken, en waar sta je nu?','Startsessie — samen zoeken we uit wat je echt nodig hebt. Je krijgt een helder plan met prioriteiten en planning.','Maken — ik ontwerp en maak wat nodig is, met tussentijdse momenten om samen te kijken en bij te sturen.','Doorontwikkelen — na de lancering blijf ik beschikbaar om te verbeteren, aan te vullen en mee te denken.'].map(x=>`<li class="rv">${x}</li>`).join('')}</ol></section>
+ <ol class="steps">${['Kennismaken — een vrijblijvend gesprek over je plannen. Wat wil je bereiken, en waar sta je nu?','Startsessie — samen zoeken we uit wat je echt nodig hebt. Je krijgt een helder plan met prioriteiten en planning.','Maken — ik ontwerp en maak wat nodig is, met tussentijdse momenten om samen te kijken en bij te sturen.','Doorontwikkelen — na de lancering blijf ik beschikbaar om te verbeteren, aan te vullen en mee te denken.'].map((x,i)=>`<li class="rv">${ic(['chat','bulb','pen','refresh'][i])}${x}</li>`).join('')}</ol></section>
 <section class="sec"><div class="split hab">
  <div class="rv">${media('2611-bram-peulers-brug','r43 pf',true,'Bram Peulers, De Merkenstudio')}</div>
  <div class="prose rv d1"><span class="label">Werkwijze</span><h2 class="h2" style="margin:14px 0 24px">${L(['AI als mijn','<span class="grad">creatieve assistent</span>.'])}</h2>
@@ -250,7 +276,7 @@ werkwijze:()=>`
  <a class="go" href="#contact" data-c="link"><i>↘</i>Neem contact op</a></div>
  <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
 <section class="sec">
- <div class="svc">${[['Wat AI doet','Snel richtingen en varianten verkennen, eerste teksten en beelden maken, onderzoek samenvatten en ontwerpen omzetten naar een werkende website of prototype.'],['Wat ik doe','Het gesprek met jou, de strategie, de smaak en de keuzes. Ik bepaal wat goed is, stuur bij en ben verantwoordelijk voor het eindresultaat.'],['Wat jij eraan hebt','Sneller iets zien en voelen, meer opties om uit te kiezen, eerder feedback van klanten en meer tijd voor wat echt telt.']].map((x,i)=>`<div class="rv d${i+1}"><span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
+ <div class="svc">${[['Wat AI doet','Snel richtingen en varianten verkennen, eerste teksten en beelden maken, onderzoek samenvatten en ontwerpen omzetten naar een werkende website of prototype.'],['Wat ik doe','Het gesprek met jou, de strategie, de smaak en de keuzes. Ik bepaal wat goed is, stuur bij en ben verantwoordelijk voor het eindresultaat.'],['Wat jij eraan hebt','Sneller iets zien en voelen, meer opties om uit te kiezen, eerder feedback van klanten en meer tijd voor wat echt telt.']].map((x,i)=>`<div class="rv d${i+1}">${ic(['sparkles','user','check'][i])}<span class="label">0${i+1}</span><h3 class="h3">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>
 </section>
 <section class="sec"><div class="split">
  <div><h2 class="h2">${L(['Zo ziet dat er','in de <span class="grad">praktijk</span> uit.'])}</h2></div>
@@ -291,8 +317,8 @@ about:()=>`
  <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv"><div class="par"><img src="/media/2611-bram-peulers-brug.webp" alt="Bram Peulers op een houten brug in het bos" loading="lazy"></div></div></section>
 <section class="sec" style="padding-top:0"><div class="skills">
- <div class="rv"><h2 class="h3">Expertises</h2><ul class="sbars">${[['UX design',96],['UI design',94],['Design systems',92],['Prototyping',92],['User research & validatie',88],['Customer journeys',88],['Workshops & brainstormsessies',90],['Webtoegankelijkheid',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Sketch',94],['InDesign',94],['Illustrator',82],['Photoshop',78],['Claude',94],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
+ <div class="rv">${ic('pentool')}<h2 class="h3">Expertises</h2><ul class="sbars">${[['UX design',96],['UI design',94],['Design systems',92],['Prototyping',92],['User research & validatie',88],['Customer journeys',88],['Workshops & brainstormsessies',90],['Webtoegankelijkheid',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
+ <div class="rv d2">${ic('cube')}<h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Sketch',94],['InDesign',94],['Illustrator',82],['Photoshop',78],['Claude',94],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
